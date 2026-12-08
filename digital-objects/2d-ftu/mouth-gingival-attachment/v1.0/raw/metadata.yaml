@@ -1,6 +1,6 @@
 title: 2D Gingival Attachment for Mouth
 description: |-
-  This functional tissue unit (FTU) illustration includes cell types related to the gingival attachment FTU in the ASCT+B Table [Mouth <>](<>). Multiple histology atlases, especially *Netter’s Essential Histology with Correlated Histopathology* (Ovalle and Nahirney 2021), *Junqueira’s Basic Histology Text & Atlas* (Mescher 2021), *Human Microscopic Anatomy* (Krstić 1994), *Histology: A Text and Atlas* (Ross et al. 2003), and *Netter’s Head and Neck Anatomy for Dentistry* (Norton and Willett 2025) were referenced. Uberon describes this FTU as follows: "The parotid gland is the largest of the salivary glands. It is found wrapped around the mandibular ramus, and it secretes saliva through Stensen's duct into the oral cavity, to facilitate mastication and swallowing." 
+  This functional tissue unit (FTU) illustration includes cell types related to the gingival attachment FTU in the ASCT+B Table [Mouth <>](<>). Multiple histology atlases, especially *Netter’s Essential Histology with Correlated Histopathology* (Ovalle and Nahirney 2021), *Junqueira’s Basic Histology Text & Atlas* (Mescher 2024), *Human Microscopic Anatomy* (Krstić 1991), *Histology: A Text and Atlas* (Wojciech Pawlina and Michael H. Ross 2019), and *Netter’s Head and Neck Anatomy for Dentistry* (Norton and Willett 2025) were referenced. Uberon describes this FTU as follows: "A multi-tissue anatomical complex that constitutes the attachment zone between the gingival tissue and the tooth surface, comprising the junctional epithelium, the supracrestal connective tissue attachment fibers, and supporting stromal and vascular elements. This structure seals the periodontal space from the oral cavity and serves as the primary physical and biological interface anchoring the free and attached gingiva to the tooth." 
 
   **Bibliography**:
 
@@ -34,14 +34,14 @@ funders:
     awardNumber: OT2OD033756
   - funder: National Institutes of Health
     awardNumber: OT2OD026671
-# hubmapId: HBM944.MMNZ.835
-# doi: https://doi.org/10.48539/HBM944.MMNZ.835
+# hubmapId: <TBD>
+# doi: https://doi.org/10.48539/<TBD>
 # citation: >-
-#   Bajema, Rachel. 2026. Mouth, Gingival Attachment 2D FTU v.1.2. https://doi.org/10.48539/HBM944.MMNZ.835.
-#   Accessed on June 15, 2026.
+#   Bajema, Rachel. 2026. 2D Gingival Attachment for Mouth, v1.0. https://doi.org/10.48539/<TBD>.
+#   Accessed on December 15, 2026.
 citationOverall: >-
   Bajema, Rachel, Supriya Bidanta, Ellen Quardokus, Bruce W. Herr II, and Katy Börner. 2026. HuBMAP CCF 2D Reference
-  Object Library https://humanatlas.io/2d-ftu-illustrations. Accessed on June 15, 2026.
+  Object Library https://humanatlas.io/2d-ftu-illustrations. Accessed on December 15, 2026.
 datatable:
   - 2d-ftu-mouth-gingival-attachment.svg
   - 2d-ftu-mouth-gingival-attachment.png
