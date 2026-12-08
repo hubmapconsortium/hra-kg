@@ -85,6 +85,12 @@ digital-objects:
   - millitome/pancreas-female-uf/v1.0
   - millitome/ovary-female-right-upenn/v1.0
   - millitome/ovary-female-left-upenn/v1.0
+  - millitome/lung-male-small/v1.0
+  - millitome/lung-male-medium/v1.0
+  - millitome/lung-male-large/v1.0
+  - millitome/lung-female-small/v1.0
+  - millitome/lung-female-medium/v1.0
+  - millitome/lung-female-large/v1.0
   - millitome/kidney-male-right-vu/v1.0
   - millitome/kidney-male-left-vu/v1.0
   - millitome/kidney-female-right-vu/v1.0
