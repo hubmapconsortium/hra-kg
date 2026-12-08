@@ -8,8 +8,8 @@ set -ev
 # do-processor update-collection collection/hra-millitomes/v2.6
 
 export VERSION=v2.6
-# Digital objects changed on develop but deliberately left out of this release (not built)
-export SKIP_DOs="asct-b/prostate/v1.2 asct-b/prostate-female/v1.0 asct-b/urethra-female/v1.0 asct-b/urethra-male/v1.0"
+# Digital objects changed on develop but deliberately left out of this release (not built), space-separated
+export SKIP_DOs=""
 export EXTRA_DOs=$(git diff --name-only main..develop | grep metadata.yaml | grep -v collection | grep -v draft | cut -d '/' -f 2,3,4 | sort | uniq | grep -vxF -f <(tr ' ' '\n' <<< "$SKIP_DOs"))
 export COLLECTIONS="collection/ds-graphs/v2025 collection/hra-millitomes/$VERSION collection/hra/$VERSION collection/hra-api/$VERSION collection/hra-ols/$VERSION"
 export CLEAN="true"
