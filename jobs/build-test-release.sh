@@ -2,14 +2,16 @@
 source constants.sh
 set -ev
 
-# do-processor update-collection collection/hra/v2.4
-# do-processor update-collection collection/hra-api/v2.4
-# do-processor update-collection collection/hra-ols/v2.4
-# do-processor update-collection collection/hra-millitomes/v2.4
+# do-processor update-collection collection/hra/v2.6
+# do-processor update-collection collection/hra-api/v2.6
+# do-processor update-collection collection/hra-ols/v2.6
+# do-processor update-collection collection/hra-millitomes/v2.6
 
-export VERSION=v2.4
-export EXTRA_DOs=$(git diff --name-only main..develop | grep metadata.yaml | grep -v collection | grep -v draft | cut -d '/' -f 2,3,4 | sort | uniq)
-export COLLECTIONS="collection/ds-graphs/v2025 collection/hra-millitomes/$VERSION collection/hra/$VERSION collection/hra-api/$VERSION collection/hra-ols/$VERSION collection/hra-millitomes/$VERSION"
+export VERSION=v2.6
+# Digital objects changed on develop but deliberately left out of this release (not built)
+export SKIP_DOs="asct-b/prostate/v1.2 asct-b/prostate-female/v1.0 asct-b/urethra-female/v1.0 asct-b/urethra-male/v1.0"
+export EXTRA_DOs=$(git diff --name-only main..develop | grep metadata.yaml | grep -v collection | grep -v draft | cut -d '/' -f 2,3,4 | sort | uniq | grep -vxF -f <(tr ' ' '\n' <<< "$SKIP_DOs"))
+export COLLECTIONS="collection/ds-graphs/v2025 collection/hra-millitomes/$VERSION collection/hra/$VERSION collection/hra-api/$VERSION collection/hra-ols/$VERSION"
 export CLEAN="true"
 export S3_HOME="s3://cdn-humanatlas-io/hra-kg--staging"
 
@@ -21,7 +23,6 @@ fi
 
 # Determine Digital Objects to process
 touch $DEPLOY_HOME/.digital-objects
-echo "graph/hra-pop/v0.11.1" > $DEPLOY_HOME/.digital-objects #temp
 for DO in $EXTRA_DOs; do
   echo $DO >> $DEPLOY_HOME/.digital-objects
 done
