@@ -30,6 +30,11 @@ funders:
     awardNumber: OT2OD033756
   - funder: National Institutes of Health
     awardNumber: OT2OD026671
+hubmapId: HBM527.JLRP.862
+doi: https://doi.org/10.48539/HBM527.JLRP.862
+citation: >-
+  Bhavsar, Antara, and Bhargav Desai. 2026. "Millitome for Lung, Female, Large, v1.0."
+  https://doi.org/10.48539/HBM527.JLRP.862. Accessed December 15, 2026.
 datatable:
   - extraction-sites.jsonld
 references:

@@ -42,11 +42,10 @@ funders:
     awardNumber: OT2OD033756
   - funder: National Institutes of Health
     awardNumber: OT2OD026671
-# hubmapId: HBM995.DHWH.798
-# doi: https://doi.org/10.48539/HBM995.DHWH.798
-# citation: >-
-#   Puig-Barbe, Aleix.
-#   2026.	"Crosswalk of Pan-Human Azimuth Annotated Cells to Cell Ontology, v1.2."
-#   https://doi.org/10.48539/HBM995.DHWH.798.	Accessed June 15, 2026.
+hubmapId: HBM923.NBSN.553
+doi: https://doi.org/10.48539/HBM923.NBSN.553
+citation: >-
+  Puig-Barbe, Aleix. 2026. "Crosswalk of Pan-Human Azimuth Annotated Cells to Cell Ontology, v1.3."
+  https://doi.org/10.48539/HBM923.NBSN.553. Accessed December 15, 2026.
 datatable:
   - pan-human-azimuth-crosswalk.csv

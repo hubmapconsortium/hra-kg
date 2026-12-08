@@ -51,12 +51,11 @@ funders:
     awardNumber: OT2OD033756
   - funder: National Institutes of Health
     awardNumber: OT2OD026671
-# hubmapId: HBM483.HZKD.494
-# doi: https://doi.org/10.48539/HBM483.HZKD.494
-# citation: >-
-#   Puig-Barbe, Aleix.
-#   2026.	"Crosswalk of Deepcelltypes-HuBMAP Annotated Cells to Cell Ontology, v1.1."
-#   https://doi.org/10.48539/HBM483.HZKD.494.	Accessed June 15, 2026.
+hubmapId: HBM553.LDRW.363
+doi: https://doi.org/10.48539/HBM553.LDRW.363
+citation: >-
+  Puig-Barbe, Aleix, and Nicole Vasilevsky. 2026. "Crosswalk of Deepcelltypes-HuBMAP Annotated Cells to Cell Ontology,
+  v1.3." https://doi.org/10.48539/HBM553.LDRW.363. Accessed December 15, 2026.
 citationOverall: >-
 datatable:
   - deepcelltypes-hubmap-crosswalk.csv

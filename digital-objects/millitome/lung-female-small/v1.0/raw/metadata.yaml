@@ -30,6 +30,11 @@ funders:
     awardNumber: OT2OD033756
   - funder: National Institutes of Health
     awardNumber: OT2OD026671
+hubmapId: HBM785.TNKW.684
+doi: https://doi.org/10.48539/HBM785.TNKW.684
+citation: >-
+  Bhavsar, Antara, and Bhargav Desai. 2026. "Millitome for Lung, Female, Small, v1.0."
+  https://doi.org/10.48539/HBM785.TNKW.684. Accessed December 15, 2026.
 datatable:
   - extraction-sites.jsonld
 references:

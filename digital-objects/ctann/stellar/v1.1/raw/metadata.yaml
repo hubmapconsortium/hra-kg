@@ -54,12 +54,11 @@ funders:
     awardNumber: OT2OD033756
   - funder: National Institutes of Health
     awardNumber: OT2OD026671
-# hubmapId: HBM554.JQLD.949
-# doi: https://doi.org/10.48539/HBM554.JQLD.949
-# citation: >-
-#   Puig-Barbe, Aleix.
-#   2025.	"Crosswalk of SpaTial cELl LeARning (STELLAR) Annotated Cells to Cell Ontology, v1.0."
-#   https://doi.org/10.48539/HBM554.JQLD.949.	Accessed December 15, 2025.
+hubmapId: HBM439.GVCB.382
+doi: https://doi.org/10.48539/HBM439.GVCB.382
+citation: >-
+  Puig-Barbe, Aleix. 2026. "Crosswalk of SpaTial cELl LeARning (STELLAR) Annotated Cells to Cell Ontology, v1.1."
+  https://doi.org/10.48539/HBM439.GVCB.382. Accessed December 15, 2026.
 datatable:
   - stellar-crosswalk.csv
 references:

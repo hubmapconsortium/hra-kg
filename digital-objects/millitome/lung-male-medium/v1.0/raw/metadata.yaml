@@ -30,6 +30,11 @@ funders:
     awardNumber: OT2OD033756
   - funder: National Institutes of Health
     awardNumber: OT2OD026671
+hubmapId: HBM247.XWNQ.729
+doi: https://doi.org/10.48539/HBM247.XWNQ.729
+citation: >-
+  Bhavsar, Antara, and Bhargav Desai. 2026. "Millitome for Lung, Male, Medium, v1.0."
+  https://doi.org/10.48539/HBM247.XWNQ.729. Accessed December 15, 2026.
 datatable:
   - extraction-sites.jsonld
 references:

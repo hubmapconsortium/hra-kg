@@ -57,12 +57,11 @@ funders:
     awardNumber: OT2OD033756
   - funder: National Institutes of Health
     awardNumber: OT2OD026671
-# hubmapId: HBM793.ZGVH.932
-# doi: https://doi.org/10.48539/HBM793.ZGVH.932
-# citation: >-
-#   Quardokus, Ellen M.
-#   2026.	"Crosswalk of Popular Vote (popV) Annotated Cells to Cell Ontology, v1.4."
-#   https://doi.org/10.48539/HBM793.ZGVH.932.	Accessed June 15, 2026.
+hubmapId: HBM674.ZGMJ.643
+doi: https://doi.org/10.48539/HBM674.ZGMJ.643
+citation: >-
+  Quardokus, Ellen M., and Aleix Puig-Barbe. 2026. "Crosswalk of Popular Vote (popV) Annotated Cells to Cell Ontology,
+  v1.5." https://doi.org/10.48539/HBM674.ZGMJ.643. Accessed December 15, 2026.
 datatable:
   - popv-crosswalk.csv
 references:

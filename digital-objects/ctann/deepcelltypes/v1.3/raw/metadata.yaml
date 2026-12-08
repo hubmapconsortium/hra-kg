@@ -51,12 +51,11 @@ funders:
     awardNumber: OT2OD033756
   - funder: National Institutes of Health
     awardNumber: OT2OD026671
-# hubmapId: HBM325.BHPL.447
-# doi: https://doi.org/10.48539/HBM325.BHPL.447
-# citation: >-
-#   Puig-Barbe, Aleix.
-#   2026.	"Crosswalk of Deepcelltypes Annotated Cells to Cell Ontology, v1.2."
-#   https://doi.org/10.48539/HBM325.BHPL.447.	Accessed June 15, 2026.
+hubmapId: HBM337.GFXS.839
+doi: https://doi.org/10.48539/HBM337.GFXS.839
+citation: >-
+  Puig-Barbe, Aleix, and Nicole Vasilevsky. 2026. "Crosswalk of Deepcelltypes Annotated Cells to Cell Ontology, v1.3."
+  https://doi.org/10.48539/HBM337.GFXS.839. Accessed December 15, 2026.
 datatable:
   - deepcelltypes-crosswalk.csv
 references:

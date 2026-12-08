@@ -52,12 +52,11 @@ funders:
     awardNumber: OT2OD033756
   - funder: National Institutes of Health
     awardNumber: OT2OD026671
-# hubmapId: HBM895.BTCC.766
-# doi: https://doi.org/10.48539/HBM895.BTCC.766
-# citation: >-
-#   Quardokus, Ellen M.
-#   2026.	"Crosswalk of CellTypist Annotated Cells to Cell Ontology, v1.3."
-#   https://doi.org/10.48539/HBM895.BTCC.766.	Accessed June 15, 2026.
+hubmapId: HBM799.WSHD.289
+doi: https://doi.org/10.48539/HBM799.WSHD.289
+citation: >-
+  Quardokus, Ellen M., and Aleix Puig-Barbe. 2026. "Crosswalk of CellTypist Annotated Cells to Cell Ontology, v1.4."
+  https://doi.org/10.48539/HBM799.WSHD.289. Accessed December 15, 2026.
 citationOverall: >-
 datatable:
   - celltypist-crosswalk.csv

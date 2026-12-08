@@ -45,13 +45,12 @@ funders:
     awardNumber: OT2OD033756
   - funder: National Institutes of Health
     awardNumber: OT2OD026671
-# hubmapId: HBM626.BRWN.943
-# doi: https://doi.org/10.48539/HBM626.BRWN.943
-# citation: >-
-#   Quardokus, Ellen M.,	Heidi Schlehlein,	Bruce W. Herr II,	and Katy Börner.	
-#   2026.	"Anatomical Structures, Cell Types and Biomarkers (ASCT+B) Tables to 3D Reference Object Library Crosswalk,
-#   v1.10."	
-#   https://doi.org/10.48539/HBM626.BRWN.943.	Accessed June 15, 2026.
+hubmapId: HBM427.RJPJ.835
+doi: https://doi.org/10.48539/HBM427.RJPJ.835
+citation: >-
+  Quardokus, Ellen M., Heidi Schlehlein, Bruce W. Herr II, and Katy Börner. 2026. "Anatomical Structures, Cell Types
+  and Biomarkers (ASCT+B) Tables to 3D Reference Object Library Crosswalk, v1.11."
+  https://doi.org/10.48539/HBM427.RJPJ.835. Accessed December 15, 2026.
 citationOverall: >-
   Schlehlein, Heidi,	Bruce W. Herr II,	Ellen M. Quardokus,	Andreas Bueckle,	and Katy Börner.	
   2025.	"HuBMAP 3D Reference Object Library."	
