@@ -1,0 +1,55 @@
+title: >-
+  OMAP-39: Organ Mapping Antibody Panel (OMAP) for Multiplexed Antibody-Based Imaging of Large Intestine (Colon) with Phenocycler-Fusion
+description: |-
+  OMAP-39 was designed for multiplexed antibody-based imaging of formalin-fixed, paraffin-embedded (FFPE) human large intestine (colon) sections on the PhenoCycler-Fusion platform (Akoya Biosciences). The panel contains 47 oligonucleotide-barcoded antibodies, 25 of which form the core panel, targeting epithelial, endothelial, stromal, and immune cell markers. Staining and imaging methods are described in Hickey et al. 2023 (https://doi.org/10.1038/s41586-023-05915-x) and https://doi.org/10.1016/j.labinv.2025.104262. OMAP-39 shares many antibody clones with OMAP-40 (lung). A representative dataset is forthcoming on the HuBMAP portal.
+creators:
+  - fullName: John Hickey
+    firstName: John
+    lastName: Hickey
+    orcid: 0000-0001-9961-7673
+  - fullName: Yang Miao
+    firstName: Yang
+    lastName: Miao
+    orcid: 0009-0002-3464-8203
+project_leads:
+  - fullName: Andrea J. Radtke
+    firstName: Andrea
+    lastName: Radtke
+    orcid: 0000-0003-4379-8967
+  - fullName: Katy Börner
+    firstName: Katy
+    lastName: Börner
+    orcid: 0000-0002-3321-6137
+  - fullName: Neil Kelleher
+    firstName: Neil
+    lastName: Kelleher
+    orcid: 0000-0002-8815-3372
+reviewers: []
+externalReviewers: []
+creation_date: "2026-12-15"
+license: >-
+  Creative Commons Attribution 4.0 International ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))
+publisher: HuBMAP
+funders:
+  - funder: National Institutes of Health
+    awardNumber: OT2OD033756
+  - funder: National Institutes of Health
+    awardNumber: OT2OD026671
+  - funder: National Cancer Institute
+    awardNumber: UH3 CA246635
+citationOverall: >-
+  Quardokus, E. M.,	D. C. Saunders,	E. McDonough,	J. W. Hickey,	C. Werlein,	C. Surrette,	
+  P. Rajbhandari,	A. M. Casals,	H. Tian,	L. Lowery,	E. K. Neumann,	F. Björklund,	
+  T. V. Neelakantan,	J. Croteau,	A. E. Wiblin,	J. Fisher,	A. J. Livengood,	K. G. Dowell,	
+  J. C. Silverstein,	J. M. Spraggins,	G. S. Pryhuber,	G. Deutsch,	F. Ginty,	
+  G. P. Nolan,	S. Melov,	D. Jonigk,	M. A. Caldwell,	I. S. Vlachos,	W. Muller,	
+  N. Gehlenborg,	B. R. Stockwell,	E. Lundberg,	M. P. Snyder,	R. N. Germain,	
+  J. M. Camarillo,	N. L. Kelleher,	K. Börner,	and A. J. Radtke.	
+  2023.	"Organ Mapping Antibody Panels: A Community Resource for Standardized Multiplexed Tissue Imaging."	
+  *Nature Methods*	20 (8):	1174–78.	https://doi.org/10.1038/s41592-023-01846-7.	Accessed December 15, 2026.
+datatable:
+  - omap-39-large-intestine-ffpe.csv
+  - omap-39-large-intestine-ffpe.xlsx
+references:
+  - https://doi.org/10.1038/s41586-023-05915-x
+  - https://doi.org/10.1016/j.labinv.2025.104262
