@@ -64,6 +64,8 @@ digital-objects:
   - asct-b/thymus/v1.5
   - asct-b/trachea/v1.1
   - asct-b/ureter/v1.1
+  - asct-b/urethra-female/v1.0
+  - asct-b/urethra-male/v1.0
   - asct-b/urinary-bladder/v1.1
   - asct-b/uterus/v1.4
   - asct-b/blood-vasculature-organ-crosswalk/v1.6

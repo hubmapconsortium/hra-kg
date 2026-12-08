@@ -98,6 +98,14 @@ draft index sheet with an "ASCT+B Fixes" menu that previews or applies those fix
 the rest in a "Fix Report" tab. Its fix rules are pure functions (`findFixes`, `fixHeader`, `fixIdCell`) that can be
 tested locally by evaluating the file in Node against the draft CSVs.
 
+Keep the script mechanical: only table-specific structural fixes that the generic rules can't detect (blank headers,
+obvious typos) go in `CONTENT_FIXES`. Content corrections (wrong ontology IDs or labels, shifted rows, missing
+references) are suggestions for the authors to make themselves, not script rules. Rules are scoped to table names,
+match rows by content (never by cell address), and only change cells whose current values match `where`;
+`FIX_CONFIG.skipRules` turns individual rules off. Before the user applies them, snapshot the current CSVs, run the
+rules in Node (`findFixes(values, version, FIX_CONFIG, tableName)`), and keep the expected CSVs so the re-pull can be
+diffed cell by cell; `do-processor --do-home <scratch dir> normalize` checks the result.
+
 ### 6. Offer to commit
 
 Show `git status --short digital-objects/asct-b` and offer to commit. Only stage draft raw files:

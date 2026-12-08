@@ -3,27 +3,24 @@ description: |-
   Anatomical Structures, Cell Types, plus Biomarkers (ASCT+B) tables (https://humanatlas.io/asctb-tables) aim to capture
   anatomical human body parts, the typology of cells, and biomarkers used to identify cell types. The tables are
   authored and reviewed by an international team of experts. The Female Prostate ASCT+B table represents terms related
-  to the adult human female prostatic urethra, including the female urethra and its epithelium, the female prostate
-  (also known as Skene's glands), and the external urethral sphincter. These include both macroscopic and microscopic
-  anatomical structures, major cell types, and protein biomarkers specific for each cell type listed. This table was
-  generated based on published histopathologic nomenclature, as well as published literature on cell-type specific
-  biomarkers. Most of the markers listed are observed in more than one study or orthogonally validated. Note that these
-  are predicted markers and a single marker to annotate a cell type is not likely sufficient or specific. Where more
-  refined cell types are not available in the ontologies, the closest general term is used. For example, there are
-  likely multiple types of urethral stromal cells; however, further characterization is needed to distinguish between
-  these cell types. Where cells of similar type occur in different locations, the closest and highest level of
-  resolution available is used. For example, basal, intermediate, and luminal epithelial cells occur in multiple
-  different contexts, including the urethral epithelium, the ducts of the prostatic urethra, and the female prostate
-  glands.
+  to the adult human female prostate (also known as the paraurethral or Skene's glands). These include both
+  macroscopic and microscopic anatomical structures, major cell types, and protein biomarkers specific for each cell
+  type listed. This table was generated based on published histopathologic nomenclature, as well as published
+  literature on cell-type specific biomarkers. Most of the markers listed are observed in more than one study or
+  orthogonally validated. Note that these are predicted markers and a single marker to annotate a cell type is not
+  likely sufficient or specific. Where more refined cell types are not available in the ontologies, the closest general
+  term is used. The basal, luminal, and ductal luminal epithelial cells and periepithelial fibroblasts of the female
+  prostate are represented with the same cell types as their counterparts in the male prostate. Cell types of the
+  female urethra are captured in the separate Female Urethra ASCT+B table.
 creators:
   - fullName: Douglas Strand
     firstName: Douglas
     lastName: Strand
     orcid: 0000-0002-0746-927X
-  - fullName: Sanjay Jain
-    firstName: Sanjay
-    lastName: Jain
-    orcid: 0000-0003-2804-127X
+  - fullName: Chad Vezina
+    firstName: Chad
+    lastName: Vezina
+    orcid: 0000-0001-7058-5399
   - fullName: Emily Paterson-Rees
     firstName: Emily
     lastName: Paterson-Rees
