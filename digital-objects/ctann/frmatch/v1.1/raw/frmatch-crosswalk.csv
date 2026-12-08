@@ -16,7 +16,7 @@ lung,UBERON:0002048,Alveolar macrophages,FR:0000004,alveolar macrophage,CL:00005
 lung,UBERON:0002048,Alveolar Mph CCL3+,FR:0000005,CCL3-positive alveolar macrophage,CL:4033041,skos:exactMatch
 lung,UBERON:0002048,Alveolar Mph MT-positive,FR:0000006,metallothionein-positive alveolar macrophage,CL:4033042,skos:exactMatch
 lung,UBERON:0002048,Alveolar Mph proliferating,FR:0000007,alveolar macrophage:proliferating,CL:0000583,skos:narrowMatch
-lung,UBERON:0002048,AT0,FR:0000008,epithelial cell of alveolus of lung:progenitor,CL:0010003,skos:narrowMatch
+lung,UBERON:0002048,AT0,FR:0000008,pulmonary alveolar epithelial cell,CL:0000322,skos:narrowMatch
 lung,UBERON:0002048,AT1,FR:0000009,type I pneumocyte,CL:0002062,skos:exactMatch
 lung,UBERON:0002048,AT2,FR:0000010,type II pneumocyte,CL:0002063,skos:exactMatch
 lung,UBERON:0002048,AT2 proliferating,FR:0000011,type II pneumocyte:proliferating,CL:0002063,skos:narrowMatch
