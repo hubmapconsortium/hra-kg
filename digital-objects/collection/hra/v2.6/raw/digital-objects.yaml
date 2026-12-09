@@ -136,6 +136,7 @@ digital-objects:
   - omap/40-lung-ffpe/v1.0
   - omap/41-skin-lung-ffpe/v1.0
   - omap/42-skin-comet/v1.0
+  - omap/43-murine-immune-codex/v1.0
   - omap/5-liver-sims/v1.4
   - omap/6-pancreas-codex/v1.4
   - omap/7-lung-cell-dive/v1.4
