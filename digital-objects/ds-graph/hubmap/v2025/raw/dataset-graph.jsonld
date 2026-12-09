@@ -104291,6 +104291,2235 @@
       ]
     },
     {
+      "@id": "https://entity.api.hubmapconsortium.org/entities/c885313e5abffe61f7b569df4efc5fdd",
+      "@type": "Donor",
+      "label": "Male, Age 56",
+      "description": "Entered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+      "link": "https://portal.hubmapconsortium.org/browse/donor/c885313e5abffe61f7b569df4efc5fdd",
+      "age": 56,
+      "sex": "Male",
+      "race": "White",
+      "consortium_name": "HuBMAP",
+      "provider_name": "TMC-Stanford",
+      "provider_uuid": "def5fd76-ed43-11e8-b56a-0e8017bdda58",
+      "samples": [
+        {
+          "@id": "https://entity.api.hubmapconsortium.org/entities/1cbc37f1900b53dddfabf20f3c3ba80a",
+          "@type": "Sample",
+          "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+          "link": "https://portal.hubmapconsortium.org/browse/sample/1cbc37f1900b53dddfabf20f3c3ba80a",
+          "description": "3 x 30 x 20 millimeter, 1.2 millimeter, 17 Sections",
+          "sample_type": "Tissue Block",
+          "rui_location": {
+            "@context": "https://hubmapconsortium.github.io/ccf-ontology/ccf-context.jsonld",
+            "@id": "http://purl.org/ccf/1.5/92f7399e-101a-49c5-ae2f-b495eefbbb47",
+            "@type": "SpatialEntity",
+            "ccf_annotations": [
+              "http://purl.obolibrary.org/obo/UBERON_0002114"
+            ],
+            "creation_date": "2022-02-16",
+            "creator": "Yiing Lin",
+            "creator_first_name": "Yiing",
+            "creator_last_name": "Lin",
+            "dimension_units": "millimeter",
+            "placement": {
+              "@context": "https://hubmapconsortium.github.io/hubmap-ontology/ccf-context.jsonld",
+              "@id": "http://purl.org/ccf/1.5/92f7399e-101a-49c5-ae2f-b495eefbbb47_placement",
+              "@type": "SpatialPlacement",
+              "placement_date": "2022-02-16",
+              "rotation_order": "XYZ",
+              "rotation_units": "degree",
+              "scaling_units": "ratio",
+              "target": "http://purl.org/ccf/latest/ccf.owl#VHMSmallIntestine",
+              "translation_units": "millimeter",
+              "x_rotation": 0,
+              "x_scaling": 1,
+              "x_translation": 18.013,
+              "y_rotation": 0,
+              "y_scaling": 1,
+              "y_translation": 222.616,
+              "z_rotation": 0,
+              "z_scaling": 1,
+              "z_translation": 21.453
+            },
+            "x_dimension": 3,
+            "y_dimension": 30,
+            "z_dimension": 20
+          },
+          "sections": [
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/09758a981879e1d906dbed395b148d24",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/09758a981879e1d906dbed395b148d24",
+              "description": "3 x 30 x 1.2 millimeter, 1.2 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 1,
+              "samples": [],
+              "datasets": [
+                {
+                  "@id": "https://entity.api.hubmapconsortium.org/entities/12d59cdf8a30bbec8d2d8cd40b1e6693",
+                  "@type": "Dataset",
+                  "label": "Registered 11/6/2026, HuBMAP Process, TMC-Stanford",
+                  "link": "https://portal.hubmapconsortium.org/browse/dataset/12d59cdf8a30bbec8d2d8cd40b1e6693",
+                  "description": "Dataset Type: PhenoCycler",
+                  "technology": "PhenoCycler",
+                  "thumbnail": "https://cdn.humanatlas.io/ui/ccf-eui/assets/icons/ico-unknown.svg"
+                }
+              ]
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/0bbb4ecc035da9f9faab076ce45635f7",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/0bbb4ecc035da9f9faab076ce45635f7",
+              "description": "3 x 30 x 1.2 millimeter, 1.2 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 2,
+              "samples": [],
+              "datasets": [
+                {
+                  "@id": "https://entity.api.hubmapconsortium.org/entities/fda10b1453e22c3ad8578cfbeb7e6201",
+                  "@type": "Dataset",
+                  "label": "Registered 11/6/2026, HuBMAP Process, TMC-Stanford",
+                  "link": "https://portal.hubmapconsortium.org/browse/dataset/fda10b1453e22c3ad8578cfbeb7e6201",
+                  "description": "Dataset Type: PhenoCycler",
+                  "technology": "PhenoCycler",
+                  "thumbnail": "https://cdn.humanatlas.io/ui/ccf-eui/assets/icons/ico-unknown.svg"
+                }
+              ]
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/0c109bf307d8d03ca7f1856a22733d18",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/0c109bf307d8d03ca7f1856a22733d18",
+              "description": "3 x 30 x 1.2 millimeter, 1.2 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 3,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/10340ed0faebe58cce7a2579fa318025",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/10340ed0faebe58cce7a2579fa318025",
+              "description": "3 x 30 x 1.2 millimeter, 1.2 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 4,
+              "samples": [],
+              "datasets": [
+                {
+                  "@id": "https://entity.api.hubmapconsortium.org/entities/b8d2ac9fe44086ad23bb5ceee808fed6",
+                  "@type": "Dataset",
+                  "label": "Registered 11/6/2026, HuBMAP Process, TMC-Stanford",
+                  "link": "https://portal.hubmapconsortium.org/browse/dataset/b8d2ac9fe44086ad23bb5ceee808fed6",
+                  "description": "Dataset Type: PhenoCycler",
+                  "technology": "PhenoCycler",
+                  "thumbnail": "https://cdn.humanatlas.io/ui/ccf-eui/assets/icons/ico-unknown.svg"
+                }
+              ]
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/349f1e9bdab727bab8d23ba2db55b3bb",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/349f1e9bdab727bab8d23ba2db55b3bb",
+              "description": "3 x 30 x 1.2 millimeter, 1.2 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 5,
+              "samples": [],
+              "datasets": [
+                {
+                  "@id": "https://entity.api.hubmapconsortium.org/entities/515f68f4fd193dee2e5a06d6fa15354a",
+                  "@type": "Dataset",
+                  "label": "Registered 11/6/2026, HuBMAP Process, TMC-Stanford",
+                  "link": "https://portal.hubmapconsortium.org/browse/dataset/515f68f4fd193dee2e5a06d6fa15354a",
+                  "description": "Dataset Type: PhenoCycler",
+                  "technology": "PhenoCycler",
+                  "thumbnail": "https://cdn.humanatlas.io/ui/ccf-eui/assets/icons/ico-unknown.svg"
+                }
+              ]
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/457deb2c709e5ab17b9863c9e158f84d",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/457deb2c709e5ab17b9863c9e158f84d",
+              "description": "3 x 30 x 1.2 millimeter, 1.2 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 6,
+              "samples": [],
+              "datasets": [
+                {
+                  "@id": "https://entity.api.hubmapconsortium.org/entities/a31c1ee859e8659bb23d059fefce4607",
+                  "@type": "Dataset",
+                  "label": "Registered 11/6/2026, HuBMAP Process, TMC-Stanford",
+                  "link": "https://portal.hubmapconsortium.org/browse/dataset/a31c1ee859e8659bb23d059fefce4607",
+                  "description": "Dataset Type: PhenoCycler",
+                  "technology": "PhenoCycler",
+                  "thumbnail": "https://cdn.humanatlas.io/ui/ccf-eui/assets/icons/ico-unknown.svg"
+                }
+              ]
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/533fab2cec8eef783827d6d33aa597b5",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/533fab2cec8eef783827d6d33aa597b5",
+              "description": "3 x 30 x 1.2 millimeter, 1.2 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 7,
+              "samples": [],
+              "datasets": [
+                {
+                  "@id": "https://entity.api.hubmapconsortium.org/entities/9c34d2a1a2d1cf179cd437fa0157039e",
+                  "@type": "Dataset",
+                  "label": "Registered 11/6/2026, HuBMAP Process, TMC-Stanford",
+                  "link": "https://portal.hubmapconsortium.org/browse/dataset/9c34d2a1a2d1cf179cd437fa0157039e",
+                  "description": "Dataset Type: PhenoCycler",
+                  "technology": "PhenoCycler",
+                  "thumbnail": "https://cdn.humanatlas.io/ui/ccf-eui/assets/icons/ico-unknown.svg"
+                }
+              ]
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/5d83f115da21931689c8800d472d847f",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/5d83f115da21931689c8800d472d847f",
+              "description": "3 x 30 x 1.2 millimeter, 1.2 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 8,
+              "samples": [],
+              "datasets": [
+                {
+                  "@id": "https://entity.api.hubmapconsortium.org/entities/051971780d72983824bd3dc43f206085",
+                  "@type": "Dataset",
+                  "label": "Registered 11/6/2026, HuBMAP Process, TMC-Stanford",
+                  "link": "https://portal.hubmapconsortium.org/browse/dataset/051971780d72983824bd3dc43f206085",
+                  "description": "Dataset Type: PhenoCycler",
+                  "technology": "PhenoCycler",
+                  "thumbnail": "https://cdn.humanatlas.io/ui/ccf-eui/assets/icons/ico-unknown.svg"
+                }
+              ]
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/9b19e23b3a93532a2370fd353dc2edb5",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/9b19e23b3a93532a2370fd353dc2edb5",
+              "description": "3 x 30 x 1.2 millimeter, 1.2 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 9,
+              "samples": [],
+              "datasets": [
+                {
+                  "@id": "https://entity.api.hubmapconsortium.org/entities/7b7e9ec65fa898fe84259382401d339b",
+                  "@type": "Dataset",
+                  "label": "Registered 11/6/2026, HuBMAP Process, TMC-Stanford",
+                  "link": "https://portal.hubmapconsortium.org/browse/dataset/7b7e9ec65fa898fe84259382401d339b",
+                  "description": "Dataset Type: PhenoCycler",
+                  "technology": "PhenoCycler",
+                  "thumbnail": "https://cdn.humanatlas.io/ui/ccf-eui/assets/icons/ico-unknown.svg"
+                }
+              ]
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/a037c6a6ad667cd91506be5c0bd4cde9",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/a037c6a6ad667cd91506be5c0bd4cde9",
+              "description": "3 x 30 x 1.2 millimeter, 1.2 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 10,
+              "samples": [],
+              "datasets": [
+                {
+                  "@id": "https://entity.api.hubmapconsortium.org/entities/8165df972cad95329f438dcb9a22d58d",
+                  "@type": "Dataset",
+                  "label": "Registered 11/6/2026, HuBMAP Process, TMC-Stanford",
+                  "link": "https://portal.hubmapconsortium.org/browse/dataset/8165df972cad95329f438dcb9a22d58d",
+                  "description": "Dataset Type: PhenoCycler",
+                  "technology": "PhenoCycler",
+                  "thumbnail": "https://cdn.humanatlas.io/ui/ccf-eui/assets/icons/ico-unknown.svg"
+                }
+              ]
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/b3851d0f7e6cab42a7d0ea63bfe693d4",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/b3851d0f7e6cab42a7d0ea63bfe693d4",
+              "description": "3 x 30 x 1.2 millimeter, 1.2 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 11,
+              "samples": [],
+              "datasets": [
+                {
+                  "@id": "https://entity.api.hubmapconsortium.org/entities/e2350701e3ef6da4edb0d3de7ec30a84",
+                  "@type": "Dataset",
+                  "label": "Registered 11/6/2026, HuBMAP Process, TMC-Stanford",
+                  "link": "https://portal.hubmapconsortium.org/browse/dataset/e2350701e3ef6da4edb0d3de7ec30a84",
+                  "description": "Dataset Type: PhenoCycler",
+                  "technology": "PhenoCycler",
+                  "thumbnail": "https://cdn.humanatlas.io/ui/ccf-eui/assets/icons/ico-unknown.svg"
+                }
+              ]
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/b670e09df6dd006dca026509238c1138",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/b670e09df6dd006dca026509238c1138",
+              "description": "3 x 30 x 1.2 millimeter, 1.2 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 12,
+              "samples": [],
+              "datasets": [
+                {
+                  "@id": "https://entity.api.hubmapconsortium.org/entities/50a37698b891726464976252b813d980",
+                  "@type": "Dataset",
+                  "label": "Registered 11/6/2026, HuBMAP Process, TMC-Stanford",
+                  "link": "https://portal.hubmapconsortium.org/browse/dataset/50a37698b891726464976252b813d980",
+                  "description": "Dataset Type: PhenoCycler",
+                  "technology": "PhenoCycler",
+                  "thumbnail": "https://cdn.humanatlas.io/ui/ccf-eui/assets/icons/ico-unknown.svg"
+                }
+              ]
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/b78158e464ac6ad9bf5677ed61c28439",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/b78158e464ac6ad9bf5677ed61c28439",
+              "description": "3 x 30 x 1.2 millimeter, 1.2 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 13,
+              "samples": [],
+              "datasets": [
+                {
+                  "@id": "https://entity.api.hubmapconsortium.org/entities/6a0634438b2b2358278916707f11de25",
+                  "@type": "Dataset",
+                  "label": "Registered 11/6/2026, HuBMAP Process, TMC-Stanford",
+                  "link": "https://portal.hubmapconsortium.org/browse/dataset/6a0634438b2b2358278916707f11de25",
+                  "description": "Dataset Type: PhenoCycler",
+                  "technology": "PhenoCycler",
+                  "thumbnail": "https://cdn.humanatlas.io/ui/ccf-eui/assets/icons/ico-unknown.svg"
+                }
+              ]
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/ba72f1078f1bdc56bb7071450bd6e039",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/ba72f1078f1bdc56bb7071450bd6e039",
+              "description": "3 x 30 x 1.2 millimeter, 1.2 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 14,
+              "samples": [],
+              "datasets": [
+                {
+                  "@id": "https://entity.api.hubmapconsortium.org/entities/faa52633c96bb948fa3d184f4cae615e",
+                  "@type": "Dataset",
+                  "label": "Registered 11/6/2026, HuBMAP Process, TMC-Stanford",
+                  "link": "https://portal.hubmapconsortium.org/browse/dataset/faa52633c96bb948fa3d184f4cae615e",
+                  "description": "Dataset Type: PhenoCycler",
+                  "technology": "PhenoCycler",
+                  "thumbnail": "https://cdn.humanatlas.io/ui/ccf-eui/assets/icons/ico-unknown.svg"
+                }
+              ]
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/e0f18502a186f383472d00b05121da3c",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/e0f18502a186f383472d00b05121da3c",
+              "description": "3 x 30 x 1.2 millimeter, 1.2 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 15,
+              "samples": [],
+              "datasets": [
+                {
+                  "@id": "https://entity.api.hubmapconsortium.org/entities/5f8aecc2041e6c7ee1d74a7363944d27",
+                  "@type": "Dataset",
+                  "label": "Registered 11/6/2026, HuBMAP Process, TMC-Stanford",
+                  "link": "https://portal.hubmapconsortium.org/browse/dataset/5f8aecc2041e6c7ee1d74a7363944d27",
+                  "description": "Dataset Type: PhenoCycler",
+                  "technology": "PhenoCycler",
+                  "thumbnail": "https://cdn.humanatlas.io/ui/ccf-eui/assets/icons/ico-unknown.svg"
+                }
+              ]
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/f27ac5c2c000fead1fa102edeb8fbd5a",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/f27ac5c2c000fead1fa102edeb8fbd5a",
+              "description": "3 x 30 x 1.2 millimeter, 1.2 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 16,
+              "samples": [],
+              "datasets": [
+                {
+                  "@id": "https://entity.api.hubmapconsortium.org/entities/65e0c6b0f0c11038f7e3bc3d780159ec",
+                  "@type": "Dataset",
+                  "label": "Registered 11/6/2026, HuBMAP Process, TMC-Stanford",
+                  "link": "https://portal.hubmapconsortium.org/browse/dataset/65e0c6b0f0c11038f7e3bc3d780159ec",
+                  "description": "Dataset Type: PhenoCycler",
+                  "technology": "PhenoCycler",
+                  "thumbnail": "https://cdn.humanatlas.io/ui/ccf-eui/assets/icons/ico-unknown.svg"
+                }
+              ]
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/f88c3e4a123b73c0103472d7fc895b9e",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/f88c3e4a123b73c0103472d7fc895b9e",
+              "description": "3 x 30 x 1.2 millimeter, 1.2 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 17,
+              "samples": [],
+              "datasets": [
+                {
+                  "@id": "https://entity.api.hubmapconsortium.org/entities/0a128c846ec0c6db7fd07efe5af18897",
+                  "@type": "Dataset",
+                  "label": "Registered 11/6/2026, HuBMAP Process, TMC-Stanford",
+                  "link": "https://portal.hubmapconsortium.org/browse/dataset/0a128c846ec0c6db7fd07efe5af18897",
+                  "description": "Dataset Type: PhenoCycler",
+                  "technology": "PhenoCycler",
+                  "thumbnail": "https://cdn.humanatlas.io/ui/ccf-eui/assets/icons/ico-unknown.svg"
+                }
+              ]
+            }
+          ],
+          "datasets": [],
+          "section_count": 17,
+          "section_size": 1.2,
+          "section_units": "millimeter"
+        },
+        {
+          "@id": "https://entity.api.hubmapconsortium.org/entities/3acf5551c558b76f60af46cab09d031b",
+          "@type": "Sample",
+          "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+          "link": "https://portal.hubmapconsortium.org/browse/sample/3acf5551c558b76f60af46cab09d031b",
+          "description": "3 x 30 x 15 millimeter, 0.9 millimeter, 17 Sections",
+          "sample_type": "Tissue Block",
+          "rui_location": {
+            "@context": "https://hubmapconsortium.github.io/ccf-ontology/ccf-context.jsonld",
+            "@id": "http://purl.org/ccf/1.5/3eba04a2-88dc-441f-9f61-2b14dcd9858c",
+            "@type": "SpatialEntity",
+            "ccf_annotations": [
+              "http://purl.obolibrary.org/obo/UBERON_0002115"
+            ],
+            "creation_date": "2022-02-16",
+            "creator": "Yiing Lin",
+            "creator_first_name": "Yiing",
+            "creator_last_name": "Lin",
+            "dimension_units": "millimeter",
+            "placement": {
+              "@context": "https://hubmapconsortium.github.io/hubmap-ontology/ccf-context.jsonld",
+              "@id": "http://purl.org/ccf/1.5/3eba04a2-88dc-441f-9f61-2b14dcd9858c_placement",
+              "@type": "SpatialPlacement",
+              "placement_date": "2022-02-16",
+              "rotation_order": "XYZ",
+              "rotation_units": "degree",
+              "scaling_units": "ratio",
+              "target": "http://purl.org/ccf/latest/ccf.owl#VHMSmallIntestine",
+              "translation_units": "millimeter",
+              "x_rotation": 0,
+              "x_scaling": 1,
+              "x_translation": 156.141,
+              "y_rotation": 0,
+              "y_scaling": 1,
+              "y_translation": 204.906,
+              "z_rotation": 164,
+              "z_scaling": 1,
+              "z_translation": 31.088
+            },
+            "x_dimension": 3,
+            "y_dimension": 30,
+            "z_dimension": 15
+          },
+          "sections": [
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/03bfbd37680a620e8da666bd2ec60588",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/03bfbd37680a620e8da666bd2ec60588",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 1,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/048ff4e450a3a9524159ae5d2f202d79",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/048ff4e450a3a9524159ae5d2f202d79",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 2,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/07c9de87a1cdca110f8e2ee269cce569",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/07c9de87a1cdca110f8e2ee269cce569",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 3,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/0ed5eaee8d4ec91babb69aefb7fc4fc8",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/0ed5eaee8d4ec91babb69aefb7fc4fc8",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 4,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/0f14891e3e74ef3e8b1520b72a43d13a",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/0f14891e3e74ef3e8b1520b72a43d13a",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 5,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/16a444bfc8284732d21aedd5e9709905",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/16a444bfc8284732d21aedd5e9709905",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 6,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/16c38a789460099e8f48bf31e1121661",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/16c38a789460099e8f48bf31e1121661",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 7,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/1e4dcf7863b864f59d14ac9bdef1dbe8",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/1e4dcf7863b864f59d14ac9bdef1dbe8",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 8,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/4b0daf4c19a2cceb6f8c494f7680f903",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/4b0daf4c19a2cceb6f8c494f7680f903",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 9,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/61e0a71546cc74924e44d87ead8453b0",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/61e0a71546cc74924e44d87ead8453b0",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 10,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/6ce61701f811d69cf1abf45d46cc845d",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/6ce61701f811d69cf1abf45d46cc845d",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 11,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/73b2967e04db4ff0e73ff587992c3155",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/73b2967e04db4ff0e73ff587992c3155",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 12,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/86ae862bcdf0c0ab019fa67e3c078b97",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/86ae862bcdf0c0ab019fa67e3c078b97",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 13,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/8ba9ac859269c26be35d7f7001a45849",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/8ba9ac859269c26be35d7f7001a45849",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 14,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/d74f7d0e6702fa661ddae2409732e474",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/d74f7d0e6702fa661ddae2409732e474",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 15,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/e1eea736011ad5a0930e0b5758fd5ec0",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/e1eea736011ad5a0930e0b5758fd5ec0",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 16,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/ea33a8ceff2c4cbd014b3965783d82e6",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/ea33a8ceff2c4cbd014b3965783d82e6",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 17,
+              "samples": [],
+              "datasets": []
+            }
+          ],
+          "datasets": [],
+          "section_count": 17,
+          "section_size": 0.9,
+          "section_units": "millimeter"
+        },
+        {
+          "@id": "https://entity.api.hubmapconsortium.org/entities/5f6c5214f63212a8298d2041b7bdb63e",
+          "@type": "Sample",
+          "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+          "link": "https://portal.hubmapconsortium.org/browse/sample/5f6c5214f63212a8298d2041b7bdb63e",
+          "description": "3 x 30 x 15 millimeter, 0.9 millimeter, 16 Sections",
+          "sample_type": "Tissue Block",
+          "rui_location": {
+            "@context": "https://hubmapconsortium.github.io/ccf-ontology/ccf-context.jsonld",
+            "@id": "http://purl.org/ccf/1.5/d578e361-3bbf-4acf-aae5-4ee8fede3216",
+            "@type": "SpatialEntity",
+            "ccf_annotations": [
+              "http://purl.obolibrary.org/obo/FMA_14966"
+            ],
+            "creation_date": "2022-02-16",
+            "creator": "Yiing Lin",
+            "creator_first_name": "Yiing",
+            "creator_last_name": "Lin",
+            "dimension_units": "millimeter",
+            "placement": {
+              "@context": "https://hubmapconsortium.github.io/hubmap-ontology/ccf-context.jsonld",
+              "@id": "http://purl.org/ccf/1.5/d578e361-3bbf-4acf-aae5-4ee8fede3216_placement",
+              "@type": "SpatialPlacement",
+              "placement_date": "2022-02-16",
+              "rotation_order": "XYZ",
+              "rotation_units": "degree",
+              "scaling_units": "ratio",
+              "target": "http://purl.org/ccf/latest/ccf.owl#VHMSmallIntestine",
+              "translation_units": "millimeter",
+              "x_rotation": 0,
+              "x_scaling": 1,
+              "x_translation": 45.361,
+              "y_rotation": 23,
+              "y_scaling": 1,
+              "y_translation": 72.859,
+              "z_rotation": 49,
+              "z_scaling": 1,
+              "z_translation": 48.203
+            },
+            "x_dimension": 3,
+            "y_dimension": 30,
+            "z_dimension": 15
+          },
+          "sections": [
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/0293bccf8366c5eb5e6adc3247cbfa97",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/0293bccf8366c5eb5e6adc3247cbfa97",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 1,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/31c489b1190376cc7192c8349ff40288",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/31c489b1190376cc7192c8349ff40288",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 2,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/603bb7a41b94dddf4f43eb1c8b6f9ca9",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/603bb7a41b94dddf4f43eb1c8b6f9ca9",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 3,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/7a64f851249abbdb9f964b617621672c",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/7a64f851249abbdb9f964b617621672c",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 4,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/80353d7c17755998850fd2ce22489162",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/80353d7c17755998850fd2ce22489162",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 5,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/ba7a7d11c5fa835c57fdcb7e1a651c0d",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/ba7a7d11c5fa835c57fdcb7e1a651c0d",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 6,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/c0a03366b88e60adddc9759234fad05d",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/c0a03366b88e60adddc9759234fad05d",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 7,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/ca1d4cd56eaeabb8c5c1e4624874a298",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/ca1d4cd56eaeabb8c5c1e4624874a298",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 8,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/cdf93a4c9947a324f3c6aa0c56760e7b",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/cdf93a4c9947a324f3c6aa0c56760e7b",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 9,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/ce08e6e201fe2c655c0ce0ed0ad45466",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/ce08e6e201fe2c655c0ce0ed0ad45466",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 10,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/d45978593fa1429d009b9696339a2265",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/d45978593fa1429d009b9696339a2265",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 11,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/e21213c4bb1fdb3d1236fb11e4b4701f",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/e21213c4bb1fdb3d1236fb11e4b4701f",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 12,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/e5868bd0a03d25c0e3b4e93d567f3cb2",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/e5868bd0a03d25c0e3b4e93d567f3cb2",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 13,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/e77d002948b9e0d6c99da0455ce056d5",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/e77d002948b9e0d6c99da0455ce056d5",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 14,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/e921ba78c028d13348502c8083da7b78",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/e921ba78c028d13348502c8083da7b78",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 15,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/f1490cc2d55be569875134fbd3998a10",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/f1490cc2d55be569875134fbd3998a10",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 16,
+              "samples": [],
+              "datasets": []
+            }
+          ],
+          "datasets": [],
+          "section_count": 16,
+          "section_size": 0.9,
+          "section_units": "millimeter"
+        },
+        {
+          "@id": "https://entity.api.hubmapconsortium.org/entities/6c8c9d95cbd2b554623388fe7386f306",
+          "@type": "Sample",
+          "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+          "link": "https://portal.hubmapconsortium.org/browse/sample/6c8c9d95cbd2b554623388fe7386f306",
+          "description": "20 x 50 x 5 millimeter, 1 millimeter, 1 Sections",
+          "sample_type": "Tissue Block",
+          "rui_location": {
+            "@context": "https://hubmapconsortium.github.io/ccf-ontology/ccf-context.jsonld",
+            "@id": "http://purl.org/ccf/1.5/1cb8c763-ffe5-4618-b329-e136b2b08645",
+            "@type": "SpatialEntity",
+            "creation_date": "2021-10-05",
+            "creator": "Yiing Lin",
+            "creator_first_name": "Yiing",
+            "creator_last_name": "Lin",
+            "dimension_units": "millimeter",
+            "placement": {
+              "@context": "https://hubmapconsortium.github.io/hubmap-ontology/ccf-context.jsonld",
+              "@id": "http://purl.org/ccf/1.5/1cb8c763-ffe5-4618-b329-e136b2b08645_placement",
+              "@type": "SpatialPlacement",
+              "placement_date": "2021-10-05",
+              "rotation_order": "XYZ",
+              "rotation_units": "degree",
+              "scaling_units": "ratio",
+              "target": "http://purl.org/ccf/latest/ccf.owl#VHMColon",
+              "translation_units": "millimeter",
+              "x_rotation": 0,
+              "x_scaling": 1,
+              "x_translation": 13.723,
+              "y_rotation": 90,
+              "y_scaling": 1,
+              "y_translation": 244.694,
+              "z_rotation": 0,
+              "z_scaling": 1,
+              "z_translation": 134.52
+            },
+            "slice_count": 1,
+            "slice_thickness": 1,
+            "x_dimension": 20,
+            "y_dimension": 50,
+            "z_dimension": 5
+          },
+          "sections": [
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/0b941a3701ee29114c43cc26f2942b01",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/0b941a3701ee29114c43cc26f2942b01",
+              "description": "20 x 50 x 1 millimeter, 1 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 1,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/20c0c50ee9c36baf983dbdde9850d56b",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/20c0c50ee9c36baf983dbdde9850d56b",
+              "description": "20 x 50 x 1 millimeter, 1 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 2,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/21d864e65f31eff7c93518ceac112ad1",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/21d864e65f31eff7c93518ceac112ad1",
+              "description": "20 x 50 x 1 millimeter, 1 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 3,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/3a12e4bc8e3f5c543a689bd9f7a94a6e",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/3a12e4bc8e3f5c543a689bd9f7a94a6e",
+              "description": "20 x 50 x 1 millimeter, 1 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 4,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/53925fb5b687c0566c5d94c00e1b62d1",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/53925fb5b687c0566c5d94c00e1b62d1",
+              "description": "20 x 50 x 1 millimeter, 1 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 5,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/5c698b05290c02b76a3cf9e515e4d07c",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/5c698b05290c02b76a3cf9e515e4d07c",
+              "description": "20 x 50 x 1 millimeter, 1 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 6,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/6e2d892ff143f89d78fb623976b4a899",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/6e2d892ff143f89d78fb623976b4a899",
+              "description": "20 x 50 x 1 millimeter, 1 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 7,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/71de6891d3ad237305dba302e35fd1f1",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/71de6891d3ad237305dba302e35fd1f1",
+              "description": "20 x 50 x 1 millimeter, 1 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 8,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/8235c9c04a11f1bdaae261ed56395243",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/8235c9c04a11f1bdaae261ed56395243",
+              "description": "20 x 50 x 1 millimeter, 1 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 9,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/907d2df5326a32c0c8c8abbf53cb4412",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/907d2df5326a32c0c8c8abbf53cb4412",
+              "description": "20 x 50 x 1 millimeter, 1 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 10,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/93b6f15b590f42df4503971eeb95adf3",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/93b6f15b590f42df4503971eeb95adf3",
+              "description": "20 x 50 x 1 millimeter, 1 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 11,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/a46beac4335bc6fd0a9ccf0a2fead7a9",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/a46beac4335bc6fd0a9ccf0a2fead7a9",
+              "description": "20 x 50 x 1 millimeter, 1 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 12,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/aca038afb87d6a46515dcbdd1d4b5459",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/aca038afb87d6a46515dcbdd1d4b5459",
+              "description": "20 x 50 x 1 millimeter, 1 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 13,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/d8eb5aa44d0429ba49006c2a00cc6743",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/d8eb5aa44d0429ba49006c2a00cc6743",
+              "description": "20 x 50 x 1 millimeter, 1 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 14,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/dad996b2894827a0c0201c69ae3cb7d0",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/dad996b2894827a0c0201c69ae3cb7d0",
+              "description": "20 x 50 x 1 millimeter, 1 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 15,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/fe29f36ecc9df91d85679320b9781bf6",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/fe29f36ecc9df91d85679320b9781bf6",
+              "description": "20 x 50 x 1 millimeter, 1 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 16,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/ff363d148010d2c3f46cdda4eb2577d3",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/ff363d148010d2c3f46cdda4eb2577d3",
+              "description": "20 x 50 x 1 millimeter, 1 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 17,
+              "samples": [],
+              "datasets": []
+            }
+          ],
+          "datasets": [],
+          "section_count": 1,
+          "section_size": 1,
+          "section_units": "millimeter"
+        },
+        {
+          "@id": "https://entity.api.hubmapconsortium.org/entities/7614f6b432c2ca3956421987cbb8019d",
+          "@type": "Sample",
+          "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+          "link": "https://portal.hubmapconsortium.org/browse/sample/7614f6b432c2ca3956421987cbb8019d",
+          "description": "3 x 30 x 15 millimeter, 0.9 millimeter, 17 Sections",
+          "sample_type": "Tissue Block",
+          "rui_location": {
+            "@context": "https://hubmapconsortium.github.io/ccf-ontology/ccf-context.jsonld",
+            "@id": "http://purl.org/ccf/1.5/bb0abbf6-2b6b-4a7d-8e18-37735db6f1c1",
+            "@type": "SpatialEntity",
+            "ccf_annotations": [
+              "http://purl.obolibrary.org/obo/UBERON_0002115",
+              "http://purl.obolibrary.org/obo/UBERON_0002114",
+              "http://purl.obolibrary.org/obo/UBERON_0001156",
+              "http://purl.obolibrary.org/obo/UBERON_0002116",
+              "http://purl.org/sig/ont/fma/fma14926",
+              "http://purl.org/sig/ont/fma/fma14930"
+            ],
+            "creation_date": "2024-09-17",
+            "creator": "Yiing Lin",
+            "creator_first_name": "Yiing",
+            "creator_last_name": "Lin",
+            "dimension_units": "millimeter",
+            "placement": {
+              "@context": "https://hubmapconsortium.github.io/ccf-ontology/ccf-context.jsonld",
+              "@id": "http://purl.org/ccf/1.5/bb0abbf6-2b6b-4a7d-8e18-37735db6f1c1_placement",
+              "@type": "SpatialPlacement",
+              "placement_date": "2024-09-17",
+              "rotation_order": "XYZ",
+              "rotation_units": "degree",
+              "scaling_units": "ratio",
+              "target": "http://purl.org/ccf/latest/ccf.owl#VHMSmallIntestine",
+              "translation_units": "millimeter",
+              "x_rotation": 0,
+              "x_scaling": 1,
+              "x_translation": 120.848,
+              "y_rotation": 8,
+              "y_scaling": 1,
+              "y_translation": 136.914,
+              "z_rotation": 1,
+              "z_scaling": 1,
+              "z_translation": 31.088
+            },
+            "x_dimension": 3,
+            "y_dimension": 30,
+            "z_dimension": 15
+          },
+          "sections": [
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/061f6066c964afe8bf8840019ea2bbd3",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/061f6066c964afe8bf8840019ea2bbd3",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 1,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/1e3f403a68f90919191034ef3d85f7ce",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/1e3f403a68f90919191034ef3d85f7ce",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 2,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/1ff1bae6e8ca17f725b391c99a9de979",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/1ff1bae6e8ca17f725b391c99a9de979",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 3,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/308a180981009d914116f02a5ecbc080",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/308a180981009d914116f02a5ecbc080",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 4,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/32f109e1e3cf49e6c88a55a2ac7bf979",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/32f109e1e3cf49e6c88a55a2ac7bf979",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 5,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/3c293da649651df9fc91de053e1c57b5",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/3c293da649651df9fc91de053e1c57b5",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 6,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/4037c0cbf7d78daeeae59bfd1d2ea5b1",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/4037c0cbf7d78daeeae59bfd1d2ea5b1",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 7,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/53411bc6d28a9b670c29cf42da75434d",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/53411bc6d28a9b670c29cf42da75434d",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 8,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/7d66fe6872005523ea359f1126da7f4d",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/7d66fe6872005523ea359f1126da7f4d",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 9,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/85ee0f343e15548ade151b7b124399d0",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/85ee0f343e15548ade151b7b124399d0",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 10,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/a4ed3a1bb50ab6c03f49c7a70823bb67",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/a4ed3a1bb50ab6c03f49c7a70823bb67",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 11,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/a974a53362622d3c789feba9bcaafab3",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/a974a53362622d3c789feba9bcaafab3",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 12,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/bbb0a647f6fb3369ab57320831cf88c2",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/bbb0a647f6fb3369ab57320831cf88c2",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 13,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/d11060096afe9134ec67f61fb577c31b",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/d11060096afe9134ec67f61fb577c31b",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 14,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/d6e57209bff397e47ab06729b1a322a0",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/d6e57209bff397e47ab06729b1a322a0",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 15,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/fa80e34d334fdf553f0d914b99fa5b45",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/fa80e34d334fdf553f0d914b99fa5b45",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 16,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/fad7205d5af559faa723a24da06256a5",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/fad7205d5af559faa723a24da06256a5",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 17,
+              "samples": [],
+              "datasets": []
+            }
+          ],
+          "datasets": [],
+          "section_count": 17,
+          "section_size": 0.9,
+          "section_units": "millimeter"
+        },
+        {
+          "@id": "https://entity.api.hubmapconsortium.org/entities/b31bbc4cbf63f9790678ef25b4e2846b",
+          "@type": "Sample",
+          "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+          "link": "https://portal.hubmapconsortium.org/browse/sample/b31bbc4cbf63f9790678ef25b4e2846b",
+          "description": "20 x 50 x 5 millimeter, 0.3 millimeter, 17 Sections",
+          "sample_type": "Tissue Block",
+          "rui_location": {
+            "@context": "https://hubmapconsortium.github.io/ccf-ontology/ccf-context.jsonld",
+            "@id": "http://purl.org/ccf/1.5/9ccf55d7-09c1-4afe-9a95-aa36c86c10a2",
+            "@type": "SpatialEntity",
+            "ccf_annotations": [
+              "http://purl.obolibrary.org/obo/UBERON_0001159"
+            ],
+            "creation_date": "2021-10-05",
+            "creator": "Yiing Lin",
+            "creator_first_name": "Yiing",
+            "creator_last_name": "Lin",
+            "dimension_units": "millimeter",
+            "placement": {
+              "@context": "https://hubmapconsortium.github.io/hubmap-ontology/ccf-context.jsonld",
+              "@id": "http://purl.org/ccf/1.5/9ccf55d7-09c1-4afe-9a95-aa36c86c10a2_placement",
+              "@type": "SpatialPlacement",
+              "placement_date": "2021-10-05",
+              "rotation_order": "XYZ",
+              "rotation_units": "degree",
+              "scaling_units": "ratio",
+              "target": "http://purl.org/ccf/latest/ccf.owl#VHMColon",
+              "translation_units": "millimeter",
+              "x_rotation": 90,
+              "x_scaling": 1,
+              "x_translation": 108.484,
+              "y_rotation": 0,
+              "y_scaling": 1,
+              "y_translation": 149.553,
+              "z_rotation": 0,
+              "z_scaling": 1,
+              "z_translation": 92.744
+            },
+            "x_dimension": 20,
+            "y_dimension": 50,
+            "z_dimension": 5
+          },
+          "sections": [
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/01fd9922ff896919dd5c879df58f700a",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/01fd9922ff896919dd5c879df58f700a",
+              "description": "20 x 50 x 0.3 millimeter, 0.3 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 1,
+              "samples": [],
+              "datasets": [
+                {
+                  "@id": "https://entity.api.hubmapconsortium.org/entities/8deb8b8d33da1d031d46bd1713dfee5b",
+                  "@type": "Dataset",
+                  "label": "Registered 11/6/2026, HuBMAP Process, TMC-Stanford",
+                  "link": "https://portal.hubmapconsortium.org/browse/dataset/8deb8b8d33da1d031d46bd1713dfee5b",
+                  "description": "Dataset Type: PhenoCycler",
+                  "technology": "PhenoCycler",
+                  "thumbnail": "https://cdn.humanatlas.io/ui/ccf-eui/assets/icons/ico-unknown.svg"
+                }
+              ]
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/0d06e5c43000aa8014a0815c41427e7d",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/0d06e5c43000aa8014a0815c41427e7d",
+              "description": "20 x 50 x 0.3 millimeter, 0.3 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 2,
+              "samples": [],
+              "datasets": [
+                {
+                  "@id": "https://entity.api.hubmapconsortium.org/entities/e5aaca729efac6bad1f9ef45cb9dd83d",
+                  "@type": "Dataset",
+                  "label": "Registered 11/6/2026, HuBMAP Process, TMC-Stanford",
+                  "link": "https://portal.hubmapconsortium.org/browse/dataset/e5aaca729efac6bad1f9ef45cb9dd83d",
+                  "description": "Dataset Type: PhenoCycler",
+                  "technology": "PhenoCycler",
+                  "thumbnail": "https://cdn.humanatlas.io/ui/ccf-eui/assets/icons/ico-unknown.svg"
+                }
+              ]
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/2e2a1e3e1af920add660495a9c2c9bb7",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/2e2a1e3e1af920add660495a9c2c9bb7",
+              "description": "20 x 50 x 0.3 millimeter, 0.3 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 3,
+              "samples": [],
+              "datasets": [
+                {
+                  "@id": "https://entity.api.hubmapconsortium.org/entities/1875a86af946c16d7704f096529bc467",
+                  "@type": "Dataset",
+                  "label": "Registered 11/6/2026, HuBMAP Process, TMC-Stanford",
+                  "link": "https://portal.hubmapconsortium.org/browse/dataset/1875a86af946c16d7704f096529bc467",
+                  "description": "Dataset Type: PhenoCycler",
+                  "technology": "PhenoCycler",
+                  "thumbnail": "https://cdn.humanatlas.io/ui/ccf-eui/assets/icons/ico-unknown.svg"
+                }
+              ]
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/3d71b857a594d9c2de0339e78f4a52d0",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/3d71b857a594d9c2de0339e78f4a52d0",
+              "description": "20 x 50 x 0.3 millimeter, 0.3 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 4,
+              "samples": [],
+              "datasets": [
+                {
+                  "@id": "https://entity.api.hubmapconsortium.org/entities/c090721759a6fe85cb59ca982465788e",
+                  "@type": "Dataset",
+                  "label": "Registered 11/6/2026, HuBMAP Process, TMC-Stanford",
+                  "link": "https://portal.hubmapconsortium.org/browse/dataset/c090721759a6fe85cb59ca982465788e",
+                  "description": "Dataset Type: PhenoCycler",
+                  "technology": "PhenoCycler",
+                  "thumbnail": "https://cdn.humanatlas.io/ui/ccf-eui/assets/icons/ico-unknown.svg"
+                }
+              ]
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/492c0f7a8097a4000ee3f49df8be53fd",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/492c0f7a8097a4000ee3f49df8be53fd",
+              "description": "20 x 50 x 0.3 millimeter, 0.3 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 5,
+              "samples": [],
+              "datasets": [
+                {
+                  "@id": "https://entity.api.hubmapconsortium.org/entities/066d8dd84c7d285fd7314700861895cc",
+                  "@type": "Dataset",
+                  "label": "Registered 11/6/2026, HuBMAP Process, TMC-Stanford",
+                  "link": "https://portal.hubmapconsortium.org/browse/dataset/066d8dd84c7d285fd7314700861895cc",
+                  "description": "Dataset Type: PhenoCycler",
+                  "technology": "PhenoCycler",
+                  "thumbnail": "https://cdn.humanatlas.io/ui/ccf-eui/assets/icons/ico-unknown.svg"
+                }
+              ]
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/5962191bda06caeca44222dc615160dc",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/5962191bda06caeca44222dc615160dc",
+              "description": "20 x 50 x 0.3 millimeter, 0.3 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 6,
+              "samples": [],
+              "datasets": [
+                {
+                  "@id": "https://entity.api.hubmapconsortium.org/entities/fb2149f67ffad59140ba2f02292549c3",
+                  "@type": "Dataset",
+                  "label": "Registered 11/6/2026, HuBMAP Process, TMC-Stanford",
+                  "link": "https://portal.hubmapconsortium.org/browse/dataset/fb2149f67ffad59140ba2f02292549c3",
+                  "description": "Dataset Type: PhenoCycler",
+                  "technology": "PhenoCycler",
+                  "thumbnail": "https://cdn.humanatlas.io/ui/ccf-eui/assets/icons/ico-unknown.svg"
+                }
+              ]
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/6649109d5857685d3bd398b91abd67fd",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/6649109d5857685d3bd398b91abd67fd",
+              "description": "20 x 50 x 0.3 millimeter, 0.3 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 7,
+              "samples": [],
+              "datasets": [
+                {
+                  "@id": "https://entity.api.hubmapconsortium.org/entities/5013c9d27c706bb320e7ccc62036fac1",
+                  "@type": "Dataset",
+                  "label": "Registered 11/6/2026, HuBMAP Process, TMC-Stanford",
+                  "link": "https://portal.hubmapconsortium.org/browse/dataset/5013c9d27c706bb320e7ccc62036fac1",
+                  "description": "Dataset Type: PhenoCycler",
+                  "technology": "PhenoCycler",
+                  "thumbnail": "https://cdn.humanatlas.io/ui/ccf-eui/assets/icons/ico-unknown.svg"
+                }
+              ]
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/69ca0fed9b9ca2f80fb2f8a40899e8d1",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/69ca0fed9b9ca2f80fb2f8a40899e8d1",
+              "description": "20 x 50 x 0.3 millimeter, 0.3 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 8,
+              "samples": [],
+              "datasets": [
+                {
+                  "@id": "https://entity.api.hubmapconsortium.org/entities/c35b01ecbd38b841c831d37f76108248",
+                  "@type": "Dataset",
+                  "label": "Registered 11/6/2026, HuBMAP Process, TMC-Stanford",
+                  "link": "https://portal.hubmapconsortium.org/browse/dataset/c35b01ecbd38b841c831d37f76108248",
+                  "description": "Dataset Type: PhenoCycler",
+                  "technology": "PhenoCycler",
+                  "thumbnail": "https://cdn.humanatlas.io/ui/ccf-eui/assets/icons/ico-unknown.svg"
+                }
+              ]
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/751688a977e75c09ca2376f7e61c4200",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/751688a977e75c09ca2376f7e61c4200",
+              "description": "20 x 50 x 0.3 millimeter, 0.3 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 9,
+              "samples": [],
+              "datasets": [
+                {
+                  "@id": "https://entity.api.hubmapconsortium.org/entities/8a344ebe44bf6413c15abbc46a2c1ca0",
+                  "@type": "Dataset",
+                  "label": "Registered 11/6/2026, HuBMAP Process, TMC-Stanford",
+                  "link": "https://portal.hubmapconsortium.org/browse/dataset/8a344ebe44bf6413c15abbc46a2c1ca0",
+                  "description": "Dataset Type: PhenoCycler",
+                  "technology": "PhenoCycler",
+                  "thumbnail": "https://cdn.humanatlas.io/ui/ccf-eui/assets/icons/ico-unknown.svg"
+                }
+              ]
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/75fed3d5fc5b2ccf642d7db570654c3c",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/75fed3d5fc5b2ccf642d7db570654c3c",
+              "description": "20 x 50 x 0.3 millimeter, 0.3 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 10,
+              "samples": [],
+              "datasets": [
+                {
+                  "@id": "https://entity.api.hubmapconsortium.org/entities/0e51784f95e4b02f502e578a69de7999",
+                  "@type": "Dataset",
+                  "label": "Registered 11/6/2026, HuBMAP Process, TMC-Stanford",
+                  "link": "https://portal.hubmapconsortium.org/browse/dataset/0e51784f95e4b02f502e578a69de7999",
+                  "description": "Dataset Type: PhenoCycler",
+                  "technology": "PhenoCycler",
+                  "thumbnail": "https://cdn.humanatlas.io/ui/ccf-eui/assets/icons/ico-unknown.svg"
+                }
+              ]
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/809da9324ec57ecdb7bad2688e8d7602",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/809da9324ec57ecdb7bad2688e8d7602",
+              "description": "20 x 50 x 0.3 millimeter, 0.3 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 11,
+              "samples": [],
+              "datasets": [
+                {
+                  "@id": "https://entity.api.hubmapconsortium.org/entities/8f768b8dd412425cdc70c24ca0e500c7",
+                  "@type": "Dataset",
+                  "label": "Registered 11/6/2026, HuBMAP Process, TMC-Stanford",
+                  "link": "https://portal.hubmapconsortium.org/browse/dataset/8f768b8dd412425cdc70c24ca0e500c7",
+                  "description": "Dataset Type: PhenoCycler",
+                  "technology": "PhenoCycler",
+                  "thumbnail": "https://cdn.humanatlas.io/ui/ccf-eui/assets/icons/ico-unknown.svg"
+                }
+              ]
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/8f8be089c3912a3eb7049ac68cb93890",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/8f8be089c3912a3eb7049ac68cb93890",
+              "description": "20 x 50 x 0.3 millimeter, 0.3 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 12,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/ad2d0dad664770df54ecb0e3281b1a2f",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/ad2d0dad664770df54ecb0e3281b1a2f",
+              "description": "20 x 50 x 0.3 millimeter, 0.3 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 13,
+              "samples": [],
+              "datasets": [
+                {
+                  "@id": "https://entity.api.hubmapconsortium.org/entities/89f0b72627165807b993374e18e33593",
+                  "@type": "Dataset",
+                  "label": "Registered 11/6/2026, HuBMAP Process, TMC-Stanford",
+                  "link": "https://portal.hubmapconsortium.org/browse/dataset/89f0b72627165807b993374e18e33593",
+                  "description": "Dataset Type: PhenoCycler",
+                  "technology": "PhenoCycler",
+                  "thumbnail": "https://cdn.humanatlas.io/ui/ccf-eui/assets/icons/ico-unknown.svg"
+                }
+              ]
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/af2001f5a2536da37c533eca0562c004",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/af2001f5a2536da37c533eca0562c004",
+              "description": "20 x 50 x 0.3 millimeter, 0.3 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 14,
+              "samples": [],
+              "datasets": [
+                {
+                  "@id": "https://entity.api.hubmapconsortium.org/entities/9db842e1f8d2924219c3654b2841f0e0",
+                  "@type": "Dataset",
+                  "label": "Registered 11/6/2026, HuBMAP Process, TMC-Stanford",
+                  "link": "https://portal.hubmapconsortium.org/browse/dataset/9db842e1f8d2924219c3654b2841f0e0",
+                  "description": "Dataset Type: PhenoCycler",
+                  "technology": "PhenoCycler",
+                  "thumbnail": "https://cdn.humanatlas.io/ui/ccf-eui/assets/icons/ico-unknown.svg"
+                }
+              ]
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/d84147d46103d82c0aaec535a3b06c04",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/d84147d46103d82c0aaec535a3b06c04",
+              "description": "20 x 50 x 0.3 millimeter, 0.3 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 15,
+              "samples": [],
+              "datasets": [
+                {
+                  "@id": "https://entity.api.hubmapconsortium.org/entities/c997de071cac14137f1b6b932ba4b4cc",
+                  "@type": "Dataset",
+                  "label": "Registered 11/6/2026, HuBMAP Process, TMC-Stanford",
+                  "link": "https://portal.hubmapconsortium.org/browse/dataset/c997de071cac14137f1b6b932ba4b4cc",
+                  "description": "Dataset Type: PhenoCycler",
+                  "technology": "PhenoCycler",
+                  "thumbnail": "https://cdn.humanatlas.io/ui/ccf-eui/assets/icons/ico-unknown.svg"
+                }
+              ]
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/e4fdc7f4d00e8953ab9f3a81cff32bed",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/e4fdc7f4d00e8953ab9f3a81cff32bed",
+              "description": "20 x 50 x 0.3 millimeter, 0.3 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 16,
+              "samples": [],
+              "datasets": [
+                {
+                  "@id": "https://entity.api.hubmapconsortium.org/entities/78471401bb5ac89caee9a5808325bfce",
+                  "@type": "Dataset",
+                  "label": "Registered 11/6/2026, HuBMAP Process, TMC-Stanford",
+                  "link": "https://portal.hubmapconsortium.org/browse/dataset/78471401bb5ac89caee9a5808325bfce",
+                  "description": "Dataset Type: PhenoCycler",
+                  "technology": "PhenoCycler",
+                  "thumbnail": "https://cdn.humanatlas.io/ui/ccf-eui/assets/icons/ico-unknown.svg"
+                }
+              ]
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/f4e9f57d8fa011f5b58bb22e3ad7a8be",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/f4e9f57d8fa011f5b58bb22e3ad7a8be",
+              "description": "20 x 50 x 0.3 millimeter, 0.3 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 17,
+              "samples": [],
+              "datasets": [
+                {
+                  "@id": "https://entity.api.hubmapconsortium.org/entities/2dccb93c8a31373bc9b92bdc4f233e5e",
+                  "@type": "Dataset",
+                  "label": "Registered 11/6/2026, HuBMAP Process, TMC-Stanford",
+                  "link": "https://portal.hubmapconsortium.org/browse/dataset/2dccb93c8a31373bc9b92bdc4f233e5e",
+                  "description": "Dataset Type: PhenoCycler",
+                  "technology": "PhenoCycler",
+                  "thumbnail": "https://cdn.humanatlas.io/ui/ccf-eui/assets/icons/ico-unknown.svg"
+                }
+              ]
+            }
+          ],
+          "datasets": [],
+          "section_count": 17,
+          "section_size": 0.3,
+          "section_units": "millimeter"
+        },
+        {
+          "@id": "https://entity.api.hubmapconsortium.org/entities/db7f0a5651a067fffd13f8df35add894",
+          "@type": "Sample",
+          "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+          "link": "https://portal.hubmapconsortium.org/browse/sample/db7f0a5651a067fffd13f8df35add894",
+          "description": "3 x 30 x 15 millimeter, 0.9 millimeter, 17 Sections",
+          "sample_type": "Tissue Block",
+          "rui_location": {
+            "@context": "https://hubmapconsortium.github.io/ccf-ontology/ccf-context.jsonld",
+            "@id": "http://purl.org/ccf/1.5/7b9d85c4-e0dd-4350-aa1b-2068d74853c5",
+            "@type": "SpatialEntity",
+            "ccf_annotations": [
+              "http://purl.obolibrary.org/obo/UBERON_0002115"
+            ],
+            "creation_date": "2022-02-16",
+            "creator": "Yiing Lin",
+            "creator_first_name": "Yiing",
+            "creator_last_name": "Lin",
+            "dimension_units": "millimeter",
+            "placement": {
+              "@context": "https://hubmapconsortium.github.io/hubmap-ontology/ccf-context.jsonld",
+              "@id": "http://purl.org/ccf/1.5/7b9d85c4-e0dd-4350-aa1b-2068d74853c5_placement",
+              "@type": "SpatialPlacement",
+              "placement_date": "2022-02-16",
+              "rotation_order": "XYZ",
+              "rotation_units": "degree",
+              "scaling_units": "ratio",
+              "target": "http://purl.org/ccf/latest/ccf.owl#VHMSmallIntestine",
+              "translation_units": "millimeter",
+              "x_rotation": 0,
+              "x_scaling": 1,
+              "x_translation": 68.784,
+              "y_rotation": 0,
+              "y_scaling": 1,
+              "y_translation": 188.764,
+              "z_rotation": 122,
+              "z_scaling": 1,
+              "z_translation": 31.088
+            },
+            "x_dimension": 3,
+            "y_dimension": 30,
+            "z_dimension": 15
+          },
+          "sections": [
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/043a5605842c60fd1eaf68ca5f9309c7",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/043a5605842c60fd1eaf68ca5f9309c7",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 1,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/0f7c59ec471c02f26f8084d2fe1a1282",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/0f7c59ec471c02f26f8084d2fe1a1282",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 2,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/13d8532a0b31d24f4ae6f2facb5313bf",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/13d8532a0b31d24f4ae6f2facb5313bf",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 3,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/14f420542b42db28d4659369032e3487",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/14f420542b42db28d4659369032e3487",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 4,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/253d973c1b9dd8de12b56761c2e0f4b5",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/253d973c1b9dd8de12b56761c2e0f4b5",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 5,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/44e571f6bf1c505119f875c0b6926d51",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/44e571f6bf1c505119f875c0b6926d51",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 6,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/4c7a240498bfcba3112122aa91a1f105",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/4c7a240498bfcba3112122aa91a1f105",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 7,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/64c102f6f311366dedf5216cf9b9986a",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/64c102f6f311366dedf5216cf9b9986a",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 8,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/73ecf6a883936da7bb72f77e3aac1f8a",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/73ecf6a883936da7bb72f77e3aac1f8a",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 9,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/762b70182c988e710e28909c7193a67a",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/762b70182c988e710e28909c7193a67a",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 10,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/76a77cf0363d07bd97e883f1c98ded1c",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/76a77cf0363d07bd97e883f1c98ded1c",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 11,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/88d3afac17edd6bb99c95b71d0f38d69",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/88d3afac17edd6bb99c95b71d0f38d69",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 12,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/901c03106ae63326ac3d9f7bfa610afb",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/901c03106ae63326ac3d9f7bfa610afb",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 13,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/adb35f3ba458bfa47e45287d42c0ffe4",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/adb35f3ba458bfa47e45287d42c0ffe4",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 14,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/dceec9ef8a7adb0d8b7b9bc880069db3",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/dceec9ef8a7adb0d8b7b9bc880069db3",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 15,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/f2141912f7aa0c9970b40b19ab815bd1",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/f2141912f7aa0c9970b40b19ab815bd1",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 16,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/fecb8580ddee050e4cd879fd2f2c1a66",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/fecb8580ddee050e4cd879fd2f2c1a66",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 17,
+              "samples": [],
+              "datasets": []
+            }
+          ],
+          "datasets": [],
+          "section_count": 17,
+          "section_size": 0.9,
+          "section_units": "millimeter"
+        },
+        {
+          "@id": "https://entity.api.hubmapconsortium.org/entities/e7668662222b51995680fb59ea9d6421",
+          "@type": "Sample",
+          "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+          "link": "https://portal.hubmapconsortium.org/browse/sample/e7668662222b51995680fb59ea9d6421",
+          "description": "3 x 30 x 15 millimeter, 0.9 millimeter, 17 Sections",
+          "sample_type": "Tissue Block",
+          "rui_location": {
+            "@context": "https://hubmapconsortium.github.io/ccf-ontology/ccf-context.jsonld",
+            "@id": "http://purl.org/ccf/1.5/ed67ebd7-4a93-4625-b02b-e0b1415c52a6",
+            "@type": "SpatialEntity",
+            "ccf_annotations": [
+              "http://purl.obolibrary.org/obo/UBERON_0002115",
+              "http://purl.obolibrary.org/obo/UBERON_0002114",
+              "http://purl.obolibrary.org/obo/UBERON_0001156",
+              "http://purl.obolibrary.org/obo/UBERON_0002116",
+              "http://purl.org/sig/ont/fma/fma14926",
+              "http://purl.org/sig/ont/fma/fma14966"
+            ],
+            "creation_date": "2024-09-17",
+            "creator": "Yiing Lin",
+            "creator_first_name": "Yiing",
+            "creator_last_name": "Lin",
+            "dimension_units": "millimeter",
+            "placement": {
+              "@context": "https://hubmapconsortium.github.io/ccf-ontology/ccf-context.jsonld",
+              "@id": "http://purl.org/ccf/1.5/ed67ebd7-4a93-4625-b02b-e0b1415c52a6_placement",
+              "@type": "SpatialPlacement",
+              "placement_date": "2024-09-17",
+              "rotation_order": "XYZ",
+              "rotation_units": "degree",
+              "scaling_units": "ratio",
+              "target": "http://purl.org/ccf/latest/ccf.owl#VHMSmallIntestine",
+              "translation_units": "millimeter",
+              "x_rotation": 21,
+              "x_scaling": 1,
+              "x_translation": 71.248,
+              "y_rotation": 8,
+              "y_scaling": 1,
+              "y_translation": 45.714,
+              "z_rotation": 1,
+              "z_scaling": 1,
+              "z_translation": 28.51
+            },
+            "x_dimension": 3,
+            "y_dimension": 30,
+            "z_dimension": 15
+          },
+          "sections": [
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/0004c1cd52a67a1c0f413b8218402d42",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/0004c1cd52a67a1c0f413b8218402d42",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 1,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/04700d064cd6ecc91c0c6cc6c824cde3",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/04700d064cd6ecc91c0c6cc6c824cde3",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 2,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/12aeb38165e0e13640407e6afb67ff9b",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/12aeb38165e0e13640407e6afb67ff9b",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 3,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/25b139e37c31e824f7b9c586819ef126",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/25b139e37c31e824f7b9c586819ef126",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 4,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/348a14a748726960a26aa40408bc43f5",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/348a14a748726960a26aa40408bc43f5",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 5,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/3e29cda2a4f78e3e89337a5af20b6ac2",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/3e29cda2a4f78e3e89337a5af20b6ac2",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 6,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/4a5e1a142e6590536c6a96e9e7645293",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/4a5e1a142e6590536c6a96e9e7645293",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 7,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/5a2f0ae6c0de0a4d8b14295bb98eefb7",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/5a2f0ae6c0de0a4d8b14295bb98eefb7",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 8,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/5b9c5fe9ddb99bdfaec1a95183c0760e",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/5b9c5fe9ddb99bdfaec1a95183c0760e",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 9,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/60ebfbc6d38d60e30471099a56d98d57",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/60ebfbc6d38d60e30471099a56d98d57",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 10,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/650e9818b6397e45afea3cb3b12ed50e",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/650e9818b6397e45afea3cb3b12ed50e",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 11,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/98336405ba7c7c286d8c9cc37741c9cc",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/98336405ba7c7c286d8c9cc37741c9cc",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 12,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/a32a9db4e7dc4002608c7efadd8281f6",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/a32a9db4e7dc4002608c7efadd8281f6",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 13,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/acca8bb51348ffb77cf5a152e41971d8",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/acca8bb51348ffb77cf5a152e41971d8",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 14,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/b572790d993eb4ad0c4c3e4e59a8d0ea",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/b572790d993eb4ad0c4c3e4e59a8d0ea",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 15,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/cd7b8fd6641cca642529aa1b5011e265",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/cd7b8fd6641cca642529aa1b5011e265",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 16,
+              "samples": [],
+              "datasets": []
+            },
+            {
+              "@id": "https://entity.api.hubmapconsortium.org/entities/f427e19742057a9996b81bd38e77fbd6",
+              "@type": "Sample",
+              "label": "Registered 11/6/2026, Thomas Karathanos, TMC-Stanford",
+              "link": "https://portal.hubmapconsortium.org/browse/sample/f427e19742057a9996b81bd38e77fbd6",
+              "description": "3 x 30 x 0.9 millimeter, 0.9 millimeter",
+              "sample_type": "Tissue Section",
+              "section_number": 17,
+              "samples": [],
+              "datasets": []
+            }
+          ],
+          "datasets": [],
+          "section_count": 17,
+          "section_size": 0.9,
+          "section_units": "millimeter"
+        }
+      ]
+    },
+    {
       "@id": "https://entity.api.hubmapconsortium.org/entities/9d0274af06926c405696a533c2fbaeb9",
       "@type": "Donor",
       "label": "Female, Age 49",
