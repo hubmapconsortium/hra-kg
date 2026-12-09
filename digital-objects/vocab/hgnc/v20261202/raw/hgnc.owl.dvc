@@ -1,0 +1,5 @@
+outs:
+- md5: c3866081369fafc212f1456a9368195a
+  size: 153436688
+  hash: md5
+  path: hgnc.owl
