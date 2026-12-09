@@ -30,9 +30,9 @@ funders:
     awardNumber: OT2OD033756
   - funder: National Institutes of Health
     awardNumber: OT2OD026671
-# citationOverall: >-
-#   Bajema, Rachel, Supriya Bidanta, Ellen Quardokus, Bruce W. Herr II, and Katy Börner. 2026. HuBMAP CCF 2D Reference
-#   Object Library https://humanatlas.io/2d-ftu-illustrations. Accessed on June 15, 2026.
+citationOverall: >-
+  Bajema, Rachel, Supriya Bidanta, Ellen Quardokus, Bruce W. Herr II, and Katy Börner. 2026. HuBMAP CCF 2D Reference
+  Object Library https://humanatlas.io/2d-ftu-illustrations. Accessed on December 15, 2026.
 hubmapId: HBM639.SCCC.366
 doi: https://doi.org/10.48539/HBM639.SCCC.366
 citation: >-
