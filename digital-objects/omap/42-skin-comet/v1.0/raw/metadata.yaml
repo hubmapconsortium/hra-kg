@@ -1,0 +1,64 @@
+title: >-
+  OMAP-42: Organ Mapping Antibody Panel (OMAP) for Multiplexed Antibody-Based Imaging of Human Skin Tissue with COMET
+description: |-
+  OMAP-42 was designed for sequential immunofluorescence imaging of formalin-fixed, paraffin-embedded (FFPE) human skin on the COMET platform (Lunaphore). The panel contains 17 unconjugated primary antibodies detected with Alexa Fluor-labeled secondary antibodies. Ten of the targets (BCL2, CDKN1A, CDKN2A, CXCL10, CXCR3, HMGB1, IL1A, LMNB1, MMP9, and PCNA) are markers associated with cellular senescence, and six (ACTA2, KRT10, KRT14, MLANA, PTPRC, and VIM) are used for cell segmentation. The staining and imaging protocol is described at https://doi.org/10.17504/protocols.io.4r3l21r8jg1y/v1. A representative dataset is forthcoming.
+creators:
+  - fullName: Nicholas Sloan
+    firstName: Nicholas
+    lastName: Sloan
+    orcid: 0000-0001-5261-7326
+  - fullName: Hemali Phatnani
+    firstName: Hemali
+    lastName: Phatnani
+    orcid: 0000-0002-6571-3891
+project_leads:
+  - fullName: Andrea J. Radtke
+    firstName: Andrea
+    lastName: Radtke
+    orcid: 0000-0003-4379-8967
+  - fullName: Katy Börner
+    firstName: Katy
+    lastName: Börner
+    orcid: 0000-0002-3321-6137
+  - fullName: Neil Kelleher
+    firstName: Neil
+    lastName: Kelleher
+    orcid: 0000-0002-8815-3372
+reviewers:
+  - fullName: Ellen M. Quardokus
+    firstName: Ellen
+    lastName: Quardokus
+    orcid: 0000-0001-7655-4833
+externalReviewers: []
+creation_date: "2026-12-15"
+license: >-
+  Creative Commons Attribution 4.0 International ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))
+publisher: HuBMAP
+funders:
+  - funder: National Institutes of Health
+    awardNumber: OT2OD033756
+  - funder: National Institutes of Health
+    awardNumber: OT2OD026671
+  - funder: National Cancer Institute
+    awardNumber: UH3 CA246635
+hubmapId: HBM273.XNZM.474
+doi: https://doi.org/10.48539/HBM273.XNZM.474
+citation: >-
+  Sloan, Nicholas, and Hemali Phatnani. 2026. "OMAP-42: Organ Mapping Antibody Panel (OMAP) for Multiplexed
+  Antibody-Based Imaging of Human Skin Tissue with COMET, v1.0." https://doi.org/10.48539/HBM273.XNZM.474. Accessed
+  December 15, 2026.
+citationOverall: >-
+  Quardokus, E. M.,	D. C. Saunders,	E. McDonough,	J. W. Hickey,	C. Werlein,	C. Surrette,	
+  P. Rajbhandari,	A. M. Casals,	H. Tian,	L. Lowery,	E. K. Neumann,	F. Björklund,	
+  T. V. Neelakantan,	J. Croteau,	A. E. Wiblin,	J. Fisher,	A. J. Livengood,	K. G. Dowell,	
+  J. C. Silverstein,	J. M. Spraggins,	G. S. Pryhuber,	G. Deutsch,	F. Ginty,	
+  G. P. Nolan,	S. Melov,	D. Jonigk,	M. A. Caldwell,	I. S. Vlachos,	W. Muller,	
+  N. Gehlenborg,	B. R. Stockwell,	E. Lundberg,	M. P. Snyder,	R. N. Germain,	
+  J. M. Camarillo,	N. L. Kelleher,	K. Börner,	and A. J. Radtke.	
+  2023.	"Organ Mapping Antibody Panels: A Community Resource for Standardized Multiplexed Tissue Imaging."	
+  *Nature Methods*	20 (8):	1174–78.	https://doi.org/10.1038/s41592-023-01846-7.	Accessed December 15, 2026.
+datatable:
+  - omap-42-skin-comet.csv
+  - omap-42-skin-comet.xlsx
+references:
+  - https://doi.org/10.17504/protocols.io.4r3l21r8jg1y/v1
