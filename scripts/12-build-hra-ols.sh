@@ -3,7 +3,7 @@ source constants.sh
 shopt -s extglob
 set -ev
 
-VERSION=v2.6
-
-# Remove individuals from hra-ols graph
-do-processor deploy --remove-individuals collection/hra-ols/$VERSION
+# Remove individuals from every hra-ols version's graph (not only the newest: a full rebuild redeploys them all)
+for obj in `ls -d digital-objects/collection/hra-ols/v* | perl -pe 's/digital-objects\///g'`; do
+  do-processor deploy --remove-individuals $obj
+done
