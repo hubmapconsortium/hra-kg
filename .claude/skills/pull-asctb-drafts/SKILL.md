@@ -106,6 +106,14 @@ match rows by content (never by cell address), and only change cells whose curre
 rules in Node (`findFixes(values, version, FIX_CONFIG, tableName)`), and keep the expected CSVs so the re-pull can be
 diffed cell by cell; `do-processor --do-home <scratch dir> normalize` checks the result.
 
+### After a release
+
+Once a release ships, freeze its draft sheets with `src/google-apps-script/freeze-release-drafts.gs`. Install it in each
+draft index (ASCT+B, CTann, OMAP) and turn on the Drive API service. Then use its "HRA Release Freeze" menu: Preview first,
+then Freeze. It protects every released sheet so only bherr can edit it, renames `<name>_vX.Y_DRAFT` -> `<name>_vX.Y`, creates
+a world-editable `<name>_vX.(Y+1)_DRAFT` copy (the old editors are re-added, and Version, Data DOI and Date are updated), and points
+the index at the copy. Update its `FREEZE_TABLES` list and `release` for each new release.
+
 ### 6. Offer to commit
 
 Show `git status --short digital-objects/asct-b` and offer to commit. Only stage draft raw files:
