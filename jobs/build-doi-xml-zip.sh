@@ -1,8 +1,8 @@
 #!/bin/bash
 source constants.sh
 
-VERSION=v2.5
-PREV=v2.4
+VERSION=v2.6
+PREV=v2.5
 CLEAN="true"
 
 COLL=collection/hra/$VERSION

@@ -15,6 +15,18 @@ rm -f jobs.txt
 queue_job() {
   echo "$1" >> jobs.txt
 }
+# Optional per-job logs: set BUILD_LOG_DIR to write each job's output to its own file
+job_log() {
+  if [ -n "${BUILD_LOG_DIR}" ]; then
+    mkdir -p "${BUILD_LOG_DIR}"
+    echo " >> ${BUILD_LOG_DIR}/$(echo "$1" | tr '/' '_').$2.log 2>&1"
+  fi
+}
+
+# Queue the slowest types (vocab, graph, ds-graph) first so they don't form a long tail
+list_dos() {
+  do-processor list | grep -v '^collection' | shuf | awk '{ print ($0 ~ /^(vocab|graph|ds-graph)\//) ? "0\t" $0 : "1\t" $0 }' | sort -s -n -k1,1 | cut -f2
+}
 wait_for_empty_queue() {
   if [ -e jobs.txt ]; then
     node ./src/parallel-jobs.js jobs.txt
@@ -23,10 +35,10 @@ wait_for_empty_queue() {
 }
 
 # Build unprocessed digital objects
-for obj in $(do-processor list | grep -v '^collection' | shuf); do
+for obj in $(list_dos); do
   if [ "${SKIP_BUILT_DOs}" = "false" ] || [ ! -e dist/${obj}/graph.ttl ] || [ ! -e digital-objects/${obj}/enriched/enriched.ttl ]; then
     mkdir -p dist/${obj}
-    queue_job "./src/run-do-processor.sh $PROCESSOR_OPTS build $BUILD_OPTS $CLEAN_DOs $obj"
+    queue_job "./src/run-do-processor.sh $PROCESSOR_OPTS build $BUILD_OPTS $CLEAN_DOs $obj$(job_log $obj build)"
   fi
 done
 
@@ -36,7 +48,7 @@ wait_for_empty_queue
 for obj in $(do-processor list | grep -v '^collection' | shuf); do
   if [ ! -e dist/${obj}/graph.ttl ] || [ ! -e digital-objects/${obj}/enriched/enriched.ttl ]; then
     mkdir -p dist/${obj}
-    queue_job "./src/run-do-processor.sh $PROCESSOR_OPTS build $BUILD_OPTS $CLEAN_DOs $obj"
+    queue_job "./src/run-do-processor.sh $PROCESSOR_OPTS build $BUILD_OPTS $CLEAN_DOs $obj$(job_log $obj build)"
   fi
 done
 
@@ -46,7 +58,7 @@ wait_for_empty_queue
 for obj in $(do-processor list | grep -v '^collection' | shuf); do
   if [ ! -e dist/${obj}/graph.ttl ] || [ ! -e digital-objects/${obj}/enriched/enriched.ttl ]; then
     mkdir -p dist/${obj}
-    queue_job "./src/run-do-processor.sh $PROCESSOR_OPTS build $BUILD_OPTS $CLEAN_DOs $obj"
+    queue_job "./src/run-do-processor.sh $PROCESSOR_OPTS build $BUILD_OPTS $CLEAN_DOs $obj$(job_log $obj build)"
   fi
 done
 

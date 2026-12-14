@@ -1,0 +1,41 @@
+title: Millitome for Lung, Female, Large
+description: |-
+  This millitome is for a large-sized Lung, Female. It defines a protocol for partitioning a human lung organ into tissue blocks and associating those tissue blocks with a unique extraction site that is located in the HRA CCF. The [HRA AMAP](https://github.com/cns-iu/hra-amap) process was used to create the included tissue block extraction sites which approximate partitioning the [Lung, Female](https://purl.humanatlas.io/ref-organ/lung-female) reference organ according to this millitome's protocol.
+  
+  **Bibliography:**
+
+  * Börner, Katy, Andreas Bueckle, Bruce W. Herr II, Leonard E. Cross, Ellen M. Quardokus, Elizabeth G. Record, Yingnan Ju, et al. 2022. “Tissue Registration and Exploration User Interfaces in Support of a Human Reference Atlas.” *Communications Biology* 5 (1): 1369. https://doi.org/10.1038/s42003-022-03644-x.
+creators:
+  - fullName: Antara Bhavsar
+    firstName: Antara
+    lastName: Bhavsar
+    orcid: 0009-0006-6491-6503
+  - fullName: Bhargav Desai
+    firstName: Bhargav
+    lastName: Desai
+    orcid: 0009-0008-6509-7698
+project_leads:
+  - fullName: Katy Börner
+    firstName: Katy
+    lastName: Börner
+    orcid: 0000-0002-3321-6137
+reviewers: []
+externalReviewers: []
+creation_date: "2026-12-15"
+license: >-
+  Creative Commons Attribution 4.0 International ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))
+publisher: HuBMAP
+funders:
+  - funder: National Institutes of Health
+    awardNumber: OT2OD033756
+  - funder: National Institutes of Health
+    awardNumber: OT2OD026671
+hubmapId: HBM527.JLRP.862
+doi: https://doi.org/10.48539/HBM527.JLRP.862
+citation: >-
+  Bhavsar, Antara, and Bhargav Desai. 2026. "Millitome for Lung, Female, Large, v1.0."
+  https://doi.org/10.48539/HBM527.JLRP.862. Accessed December 15, 2026.
+datatable:
+  - extraction-sites.jsonld
+references:
+  - https://doi.org/10.1038/s42003-022-03644-x

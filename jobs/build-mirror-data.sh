@@ -3,7 +3,7 @@ source constants.sh
 shopt -s extglob
 set -ev
 
-VERSION=v2.5
+VERSION=v2.6
 DIR=dist
 ARCHIVE=scratch/hra-kg.${VERSION}.tar.xz
 mkdir -p scratch

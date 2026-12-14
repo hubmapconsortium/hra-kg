@@ -1,6 +1,6 @@
 title: Millitome for UPenn Ovary, Female, Right
 description: |-
-  This millitome was designed in collaboration with University of Pennsylvania for the Ovary, Female, Right. It defines a protocol for partitioning a human kidney organ into tissue blocks and associating those tissue blocks with a unique extraction site that is located in the HRA CCF. The [HRA AMAP](https://github.com/cns-iu/hra-amap) process was used to create the included tissue block extraction sites which approximate partitioning the [Ovary, Female, Right](https://purl.humanatlas.io/ref-organ/ovary-female-right) reference organ according to this millitome's protocol.
+  This millitome was designed in collaboration with University of Pennsylvania for the Ovary, Female, Right. It defines a protocol for partitioning a human ovary organ into tissue blocks and associating those tissue blocks with a unique extraction site that is located in the HRA CCF. The [HRA AMAP](https://github.com/cns-iu/hra-amap) process was used to create the included tissue block extraction sites which approximate partitioning the [Ovary, Female, Right](https://purl.humanatlas.io/ref-organ/ovary-female-right) reference organ according to this millitome's protocol.
   
   **Bibliography:**
 

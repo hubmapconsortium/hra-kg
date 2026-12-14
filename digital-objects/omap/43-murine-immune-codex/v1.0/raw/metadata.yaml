@@ -1,0 +1,83 @@
+title: >-
+  OMAP-43: Organ Mapping Antibody Panel (OMAP) for Multiplexed Antibody-Based Imaging of Spleen and Thymus with CODEX (Mouse)
+description: |-
+  OMAP-43 was designed for multiplexed antibody-based imaging of fresh frozen mouse spleen and thymus with CODEX (Akoya Biosciences). It is the first mouse OMAP. The panel contains 44 oligonucleotide-barcoded antibodies, 15 of which form the core panel, targeting immune cell populations (T cells, B cells, myeloid cells, erythroid cells), stromal and endothelial cells, and markers of cellular senescence, DNA damage, proliferation and chromatin state (p16, p21, p53, 53BP1, gH2AX, Rb, Ki67, LaminB1 and histone modifications). Detected proteins are identified by mouse gene IDs from Mouse Genome Informatics (MGI). The staining and imaging protocol is described at https://doi.org/10.17504/protocols.io.8epv5jdbnl1b/v1, and a representative dataset is available on the SenNet portal (https://doi.org/10.60586/snt675.mcsm.666).
+creators:
+  - fullName: Jungmin Nam
+    firstName: Jungmin
+    lastName: Nam
+    orcid: 0000-0002-6717-1328
+  - fullName: Anthony Fung
+    firstName: Anthony
+    lastName: Fung
+    orcid: 0000-0003-1631-7451
+  - fullName: Fu Gao
+    firstName: Fu
+    lastName: Gao
+    orcid: 0000-0002-3542-7106
+  - fullName: Yunhee Youm
+    firstName: Yunhee
+    lastName: Youm
+    orcid: 0000-0002-8098-8527
+  - fullName: Ruth Montgomery
+    firstName: Ruth
+    lastName: Montgomery
+    orcid: 0000-0002-8661-4454
+  - fullName: Vishwa Deep Dixit
+    firstName: Vishwa Deep
+    lastName: Dixit
+    orcid: 0000-0002-5341-6494
+  - fullName: Rong Fan
+    firstName: Rong
+    lastName: Fan
+    orcid: 0000-0001-7805-8059
+project_leads:
+  - fullName: Andrea J. Radtke
+    firstName: Andrea
+    lastName: Radtke
+    orcid: 0000-0003-4379-8967
+  - fullName: Katy Börner
+    firstName: Katy
+    lastName: Börner
+    orcid: 0000-0002-3321-6137
+  - fullName: Neil Kelleher
+    firstName: Neil
+    lastName: Kelleher
+    orcid: 0000-0002-8815-3372
+reviewers:
+  - fullName: Ellen M. Quardokus
+    firstName: Ellen
+    lastName: Quardokus
+    orcid: 0000-0001-7655-4833
+externalReviewers: []
+creation_date: "2026-12-15"
+license: >-
+  Creative Commons Attribution 4.0 International ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))
+publisher: HuBMAP
+funders:
+  - funder: National Institutes of Health
+    awardNumber: OT2OD033756
+  - funder: National Institutes of Health
+    awardNumber: OT2OD026671
+hubmapId: HBM677.NKGX.986
+doi: https://doi.org/10.48539/HBM677.NKGX.986
+citation: >-
+  Nam, Jungmin, Anthony Fung, Fu Gao, Yunhee Youm, Ruth Montgomery, Vishwa Deep Dixit, and Rong Fan. 2026. "OMAP-43: Organ Mapping Antibody Panel (OMAP) for Multiplexed
+  Antibody-Based Imaging of Spleen and Thymus with CODEX (Mouse), v1.0." https://doi.org/10.48539/HBM677.NKGX.986.
+  Accessed December 15, 2026.
+citationOverall: >-
+  Quardokus, E. M.,	D. C. Saunders,	E. McDonough,	J. W. Hickey,	C. Werlein,	C. Surrette,	
+  P. Rajbhandari,	A. M. Casals,	H. Tian,	L. Lowery,	E. K. Neumann,	F. Björklund,	
+  T. V. Neelakantan,	J. Croteau,	A. E. Wiblin,	J. Fisher,	A. J. Livengood,	K. G. Dowell,	
+  J. C. Silverstein,	J. M. Spraggins,	G. S. Pryhuber,	G. Deutsch,	F. Ginty,	
+  G. P. Nolan,	S. Melov,	D. Jonigk,	M. A. Caldwell,	I. S. Vlachos,	W. Muller,	
+  N. Gehlenborg,	B. R. Stockwell,	E. Lundberg,	M. P. Snyder,	R. N. Germain,	
+  J. M. Camarillo,	N. L. Kelleher,	K. Börner,	and A. J. Radtke.	
+  2023.	"Organ Mapping Antibody Panels: A Community Resource for Standardized Multiplexed Tissue Imaging."	
+  *Nature Methods*	20 (8):	1174–78.	https://doi.org/10.1038/s41592-023-01846-7.	Accessed December 15, 2026.
+datatable:
+  - omap-43-murine-immune-codex.csv
+  - omap-43-murine-immune-codex.xlsx
+references:
+  - https://doi.org/10.17504/protocols.io.8epv5jdbnl1b/v1
+  - https://doi.org/10.60586/snt675.mcsm.666

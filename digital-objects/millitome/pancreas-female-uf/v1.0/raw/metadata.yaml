@@ -1,6 +1,6 @@
 title: Millitome for UF Pancreas, Female
 description: |-
-  This millitome was designed in collaboration with University of Florida for the Pancreas, Female. It defines a protocol for partitioning a human kidney organ into tissue blocks and associating those tissue blocks with a unique extraction site that is located in the HRA CCF. The [HRA AMAP](https://github.com/cns-iu/hra-amap) process was used to create the included tissue block extraction sites which approximate partitioning the [Pancreas, Female](https://purl.humanatlas.io/ref-organ/pancreas-female) reference organ according to this millitome's protocol.
+  This millitome was designed in collaboration with University of Florida for the Pancreas, Female. It defines a protocol for partitioning a human pancreas organ into tissue blocks and associating those tissue blocks with a unique extraction site that is located in the HRA CCF. The [HRA AMAP](https://github.com/cns-iu/hra-amap) process was used to create the included tissue block extraction sites which approximate partitioning the [Pancreas, Female](https://purl.humanatlas.io/ref-organ/pancreas-female) reference organ according to this millitome's protocol.
   
   **Bibliography:**
 
