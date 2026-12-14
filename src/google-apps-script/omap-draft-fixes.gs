@@ -23,7 +23,7 @@
  *   - "Change Log": one row per cell actually changed, with table, cell link, antibody, rule, old and new value,
  *     who ran it and when, plus empty "SME status" / "SME notes" columns for sign-off.
  *     Append-only: the script never clears or rewrites it. Filter by Table to report back to each SME.
- *     jobs/pull-omap-drafts.sh in hra-kg copies these rows into change-logs/omap-v2.6/change-log.csv, which also
+ *     jobs/pull-omap-drafts.sh in hra-kg copies these rows into scratch/change-logs/omap-v2.6/change-log.csv, which also
  *     records changes made outside this script.
  *
  * What gets fixed automatically (stage 1):
@@ -250,7 +250,7 @@ const RENAMED_COLUMNS = [
 // --- Stage 4 SME answers ---
 
 /**
- * Changes the authors asked for in their answers to the review packets (change-logs/omap-v2.6/sme-questions.csv).
+ * Changes the authors asked for in their answers to the review packets (scratch/change-logs/omap-v2.6/sme-questions.csv).
  * A row is found by its omap_id and its RRID as the sheet had it before this run. A cell is changed only if it still
  * holds `from`; if it holds something else (other than `to`), the run flags it instead of overwriting it.
  */

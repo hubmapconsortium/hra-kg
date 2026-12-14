@@ -7,7 +7,7 @@
  * Options:
  *   --dry-run   Report what changed, but don't write any files
  *
- * Files (in change-logs/omap-v2.6):
+ * Files (in scratch/change-logs/omap-v2.6):
  *   original/omap-<name>.csv    Each table as first received from the subject matter experts. Written once.
  *   snapshots/omap-<name>.csv   Each table as of the last pull. Replaced on every pull.
  *   change-log.csv              One row per changed cell, from every source. Rows are only ever added;
@@ -45,7 +45,7 @@ const INDEX_GID = '0';
 const SHEET_LOG_TAB = 'Change Log';
 
 /** Where the local log and table copies live, relative to the repo root */
-const LOG_HOME = './change-logs/omap-v2.6';
+const LOG_HOME = './scratch/change-logs/omap-v2.6';
 
 const LOG_COLUMNS = [
   'timestamp_utc',
