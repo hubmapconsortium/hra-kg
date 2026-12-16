@@ -281,7 +281,10 @@ def cmd_manifest(args):
 
 
 def cmd_push(args):
-    import boto3
+    try:
+        import boto3
+    except ImportError:
+        sys.exit("error: push needs boto3 (pip install --user boto3); pull does not")
     from boto3.s3.transfer import TransferConfig
     from botocore.config import Config
 
