@@ -15,3 +15,7 @@ for COLL in $COLLECTIONS; do
 done
 
 aws s3 sync ${OUT}/ s3://cdn-humanatlas-io/hra-asctb-json-releases/
+
+if [ "${OPEN_DATA_BUCKET}" != "" ]; then
+  aws --profile ${OPEN_DATA_PROFILE:-hra-opendata} s3 sync ${OUT}/ ${OPEN_DATA_BUCKET}/releases/asctb-json/
+fi

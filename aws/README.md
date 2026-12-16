@@ -65,6 +65,22 @@ These files set up and fill the bucket:
 Uploads use a local AWS profile, `hra-opendata`, holding the upload user's access key. Never commit that key
 or give it to CI.
 
+### Releasing to the bucket
+
+Set `OPEN_DATA_BUCKET="s3://human-reference-atlas"` (and optionally `OPEN_DATA_PROFILE`) in `env.sh`; when it is
+unset, the steps below skip the bucket. For each HRA release:
+
+1. After `do-processor bump-draft` creates a new version, write its manifest and commit it:
+   `jobs/push-large-files.sh digital-objects/<type>/<name>/<version>`, then `git add` + `git commit`.
+2. `scripts/81-deploy-open-data.sh` runs after `scripts/80-deploy.sh` (in `run.sh` and
+   `jobs/build-test-release-fast.sh`). It syncs `dist/` to `digital-objects/` with `--delete` (mirroring the
+   CDN) and then pushes the raw sources of all released versions to `source/`. The push stops if a version's
+   manifest is missing, stale or uncommitted.
+3. `jobs/build-mirror-data.sh` uploads the full-KG archive to `releases/hra-kg/`, and `jobs/gen-asctb-json.sh`
+   uploads the ASCT+B JSON files to `releases/asctb-json/`, as well as to the CDN.
+4. The GLB/OFF zips are built outside this repo. Copy a new one from the CDN with
+   `aws/copy-to-open-data.py hra-glb-off-releases/=releases/glb-off/ --execute`.
+
 ### Removing a file uploaded by mistake
 
 Because versioning is on and the bucket is public, deleting an object only hides it: earlier versions stay
