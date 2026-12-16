@@ -142,13 +142,14 @@ def read_manifest(version):
     return rows
 
 
-def build_manifest(version, workers=8):
-    """Compute rows for every raw file (hashing in parallel)."""
+def build_manifest(version, workers=8, cache=None):
+    """Compute rows for every raw file (hashing in parallel; reusing cached hashes if given)."""
     raw = os.path.join(version, "raw")
     files = raw_files(version)
     sizes = {rel: os.path.getsize(os.path.join(raw, rel)) for rel in files}
+    hash_one = cache.sha256 if cache else sha256_file
     with ThreadPoolExecutor(max_workers=workers) as pool:
-        hashes = dict(zip(files, pool.map(lambda r: sha256_file(os.path.join(raw, r)), files)))
+        hashes = dict(zip(files, pool.map(lambda r: hash_one(os.path.join(raw, r)), files)))
     return {rel: {"size": sizes[rel], "sha256": hashes[rel],
                   "location": "s3" if kept_in_s3(rel, sizes[rel]) else "git"} for rel in files}
 
@@ -203,7 +204,8 @@ def is_released(version):
 
 
 class HashCache:
-    """sha256 of local files keyed by path, trusted while size and mtime are unchanged."""
+    """sha256 of local files keyed by path, trusted while size and mtime are unchanged; also the
+    sha256 metadata of S3 objects keyed by "s3:<key>", trusted while the object's ETag is unchanged."""
 
     def __init__(self):
         git_dir = subprocess.run(["git", "rev-parse", "--git-dir"], capture_output=True,
@@ -233,11 +235,27 @@ class HashCache:
     def save(self):
         if not self.path:
             return
-        self.entries = {p: e for p, e in self.entries.items() if os.path.exists(p)}
+        self.entries = {p: e for p, e in self.entries.items() if p.startswith("s3:") or os.path.exists(p)}
         tmp = self.path + ".tmp"
         with open(tmp, "w") as f:
             json.dump(self.entries, f, separators=(",", ":"))
         os.replace(tmp, self.path)
+
+
+class GitState:
+    """Tracked and modified paths under some folders, from one git call each (not one per file)."""
+
+    def __init__(self, paths):
+        paths = paths or ["digital-objects"]
+        self.tracked = set(subprocess.run(["git", "ls-files", "-z", "--", *paths], capture_output=True,
+                                          text=True).stdout.split("\0"))
+        out = subprocess.run(["git", "status", "--porcelain", "-z", "--untracked-files=all", "--", *paths],
+                             capture_output=True, text=True).stdout
+        self.dirty = {e[3:] for e in out.split("\0") if len(e) > 3}
+
+    def clean(self, path):
+        path = os.path.normpath(path)
+        return path in self.tracked and path not in self.dirty
 
 
 def git_clean(path):
@@ -269,14 +287,16 @@ def cmd_status(args):
 
 def cmd_manifest(args):
     n = 0
+    cache = HashCache()
     for v in find_versions(args.paths):
-        rows = build_manifest(v, args.workers)
+        rows = build_manifest(v, args.workers, cache)
         write_manifest(v, rows)
         write_gitignore(v, rows)
         n += 1
         if args.verbose:
             s3n = sum(1 for r in rows.values() if r["location"] == "s3")
             print(f"{v}: {len(rows)} files ({s3n} in s3)")
+    cache.save()
     print(f"Wrote manifests for {n} version folders.", file=sys.stderr)
 
 
@@ -294,20 +314,34 @@ def cmd_push(args):
     xfer = TransferConfig(multipart_threshold=64 * MiB, multipart_chunksize=64 * MiB)
 
     plan, deletes, orphans, errors = [], [], [], []
-    for v in find_versions(args.paths):
-        rows = build_manifest(v, args.workers)
+    cache = HashCache()
+    versions = list(find_versions(args.paths))
+
+    # One listing of everything under the versions' common prefix, instead of one per version.
+    remote_all = {}
+    if versions:
+        prefix = f"{S3_PREFIX}{os.path.commonpath(versions)}/".replace(os.sep, "/")
+        for page in s3.get_paginator("list_objects_v2").paginate(Bucket=BUCKET, Prefix=prefix):
+            for o in page.get("Contents", []):
+                remote_all[o["Key"]] = o
+
+    git = GitState(args.paths)
+    by_version = {}
+    for k in remote_all:
+        by_version.setdefault(k.split("/raw/", 1)[0] + "/raw/", set()).add(k)
+
+    to_check = []  # (version, rel, local, key, sha, guard): in S3 already; compare sha256 below
+    for v in versions:
+        rows = build_manifest(v, args.workers, cache)
         existing = read_manifest(v)
         has_manifest = existing is not None
         if existing != rows:
             errors.append(f"{v}: raw.manifest.csv is missing or out of date; run 'manifest' and commit it first")
-        elif not git_clean(os.path.join(v, "raw", MANIFEST)):
+        elif not git.clean(os.path.join(v, "raw", MANIFEST)):
             errors.append(f"{v}: commit raw.manifest.csv before pushing")
-        released = is_released(v)
-        guard = released and not args.allow_released
-        remote = {}
-        for page in s3.get_paginator("list_objects_v2").paginate(Bucket=BUCKET, Prefix=s3_key(v, "")):
-            for o in page.get("Contents", []):
-                remote[o["Key"]] = o
+        guard = is_released(v) and not args.allow_released
+        vprefix = s3_key(v, "")
+        remote = by_version.get(vprefix, set())
         files = list(rows) + ([MANIFEST] if has_manifest else [])
         for rel in files:
             key = s3_key(v, rel)
@@ -315,16 +349,10 @@ def cmd_push(args):
             sha = rows[rel]["sha256"] if rel in rows else sha256_file(local)
             if key not in remote:
                 plan.append((local, key, sha, "new"))
-                continue
-            head = s3.head_object(Bucket=BUCKET, Key=key)
-            if head.get("Metadata", {}).get("sha256") == sha:
-                continue  # already up to date
-            if guard and rel not in ALWAYS_UPDATABLE:
-                errors.append(f"{key}: differs from S3, and {v} is released (has a doi); "
-                              f"pass --allow-released to overwrite it")
-            plan.append((local, key, sha, "update"))
+            else:
+                to_check.append((v, rel, local, key, sha, guard))
         expected = {s3_key(v, rel) for rel in files}
-        for key in sorted(set(remote) - expected):
+        for key in sorted(remote - expected):
             if not args.delete:
                 orphans.append(key)
             elif guard:
@@ -332,6 +360,29 @@ def cmd_push(args):
                               f"pass --allow-released to delete it")
             else:
                 deletes.append(key)
+    cache.save()
+
+    # Compare the sha256 stored with each S3 object. It is cached locally by the object's ETag
+    # (from the listing above), so only new or changed objects need a HEAD request.
+    def remote_sha(item):
+        key = item[3]
+        etag = remote_all[key]["ETag"]
+        hit = cache.entries.get("s3:" + key)
+        if hit and hit[0] == etag:
+            return hit[1]
+        sha = s3.head_object(Bucket=BUCKET, Key=key).get("Metadata", {}).get("sha256")
+        cache.entries["s3:" + key] = [etag, sha]
+        return sha
+    with ThreadPoolExecutor(max_workers=args.workers * 2) as pool:
+        for (v, rel, local, key, sha, guard), rsha in zip(to_check, pool.map(remote_sha, to_check)):
+            if rsha == sha:
+                continue  # already up to date
+            if guard and rel not in ALWAYS_UPDATABLE:
+                errors.append(f"{key}: differs from S3, and {v} is released (has a doi); "
+                              f"pass --allow-released to overwrite it")
+            plan.append((local, key, sha, "update"))
+    cache.save()
+
     # Upload data files before manifests so a manifest never points at missing files,
     # and delete only after the new manifests are up.
     plan.sort(key=lambda t: t[1].endswith("/" + MANIFEST))
