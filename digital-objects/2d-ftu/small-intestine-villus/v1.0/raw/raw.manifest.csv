@@ -1,0 +1,6 @@
+path,size,sha256,location
+2d-ftu-small-intestine-villus.ai,10970219,4e8f0ea985b982fd959f177383f795eccf3531be364c76c8f0cf0a0a846cc8f9,s3
+2d-ftu-small-intestine-villus.png,705243,3e0fa138e96540bbd7d9bbbe78448cee0dc04c1f5f376ecae6aa576241003eaf,git
+2d-ftu-small-intestine-villus.svg,6516629,9ac4050318cd6d366e065d796fedb2d451545ce0789e34611acf49b7736df53a,s3
+crosswalk.csv,74874,d38eb7ff18388f67cdba9ab6c76ebc53c0363dd0c086ba82ea23ea2ae14361cc,git
+metadata.yaml,2481,8ce00ce17d7fbf089e2d2196a103fddaee913e06aad6d245e7119f0494d74760,git

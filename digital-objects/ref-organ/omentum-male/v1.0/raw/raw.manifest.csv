@@ -1,0 +1,4 @@
+path,size,sha256,location
+3d-vh-m-omentum.glb,2603108,f77dd32911b9ef15bf831831914074b520e6fd1bf879f1eb6ca931e4049706b7,s3
+crosswalk.csv,63,124df29cd6e9e1e6f884bfea8d8c3deb1d9ecd87bbdb2f7712dd65416a1c9150,git
+metadata.yaml,1771,2e03c6029ce23fc1d58f35e68b2d6b64bb8c895a0d17447b299fd138bee7570c,git

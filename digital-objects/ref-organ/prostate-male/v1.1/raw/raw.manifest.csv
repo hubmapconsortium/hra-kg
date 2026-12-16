@@ -1,0 +1,4 @@
+path,size,sha256,location
+VH_M_Prostate.glb,4086328,ec1023e0a1b81f71865872bb720404abc7bb6378a54ac71fa9f24579b097f48a,s3
+crosswalk.csv,1283,c5cedd551744c4575043964ea4fdc1ddfcb1ed0f98aae07bec5a22377bcd79e8,git
+metadata.yaml,1531,33f9a8e9cbbd3d11cc8e4a016752adaebda0084f9ac499b1b0c1026f13b91768,git

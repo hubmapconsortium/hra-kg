@@ -1,0 +1,4 @@
+path,size,sha256,location
+VH_M_Skin.glb,1933420,7a87d4ac1837be56e666d9e64a66dd8dfcf2e4ac07f6eb490c76ab243d6e14b1,s3
+crosswalk.csv,65,0445fc54a80a6b9a7af5e4953fc2f858a911c350a5db62ef24e8ecaf2d7b000f,git
+metadata.yaml,1412,53c7e062c58c62eb687aa9069e2a99a82e1c1384e7d1462b581f3fddb3e33534,git

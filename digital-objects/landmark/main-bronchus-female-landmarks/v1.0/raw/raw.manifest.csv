@@ -1,0 +1,4 @@
+path,size,sha256,location
+3d-vh-f-main-bronchus-landmark.glb,24469200,872ffcdb815b4823c038da8e99e67e1d3f6729639c9c2da1d68644f8c9704eb9,s3
+crosswalk.csv,900,570642dd532c6bdb59599b2c0f4c2c9858e95db1efa352218228f5cce5950663,git
+metadata.yaml,723,2f1ff0281a6127d59b79c4f822b5c1f95ab7e1578d93fffdf0383591fc4aabee,git

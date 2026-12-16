@@ -1,0 +1,6 @@
+path,size,sha256,location
+2d-ftu-skin-hair-follicle.ai,20809050,71ae6c248c735e9d29ce693fe2fe2aaf10964927f863952e7921c458e11b344b,s3
+2d-ftu-skin-hair-follicle.png,1367748,3c24c0a09890cc5d1032878f959295abdbdd202ae83bb4d1895afbb5cd04d9b5,s3
+2d-ftu-skin-hair-follicle.svg,6284697,3c3280c640f283fd7f20ee4217f060eaa455dffaeed3eee9fc44e29a0f4aba3f,s3
+crosswalk.csv,9596,3c189ab750443e91295ae0a05c4dfb2bf9688430ccaebd4739e0d9bdc9bc4064,git
+metadata.yaml,2401,4a4272540c2b7009eb0e9588999ed4401c21265e08ddc0866548fd7033575971,git

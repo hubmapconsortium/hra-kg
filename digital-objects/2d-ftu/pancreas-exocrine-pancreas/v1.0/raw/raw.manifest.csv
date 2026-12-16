@@ -1,0 +1,6 @@
+path,size,sha256,location
+2d-ftu-pancreas-exocrine-pancreas.ai,2251278,85dbe2c7f86de8b37f0c414acfecd6336881b49cec7c0121b95f334843783e96,s3
+2d-ftu-pancreas-exocrine-pancreas.png,257214,0e42ccd727803375c3a9f2cf01be6906ae2433ac97b2d6ae5e8ae9201972b014,git
+2d-ftu-pancreas-exocrine-pancreas.svg,470544,78e8f2163f09b14cb93343e91229ae35809a2b515aff9159561f56dcca04ed7b,git
+crosswalk.csv,6363,f69a558f23f1f8e9bbf5592738c7624875a81e3c90375896ae7b2cfe180e9fe7,git
+metadata.yaml,2235,6230dd7eb52195515b6faaa9c46830a8d75f19556f707072273e072d7b672071,git

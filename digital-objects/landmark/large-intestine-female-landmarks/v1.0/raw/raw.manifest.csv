@@ -1,0 +1,4 @@
+path,size,sha256,location
+3d-vh-f-large-intestine-landmark.glb,1193024,e23724dce437aafefd1a8623168dacd6ec51fbb2783fc2e15cbf5bfdb493cd38,s3
+crosswalk.csv,465,46d2b48995c593adb4703ee8d68757d9a25f1836640932d6da8fe5c800b1a9c6,git
+metadata.yaml,1355,d40ba633664df3af5278b941717ce74b23cdf1748370bd1158addcda11abff9e,git

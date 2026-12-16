@@ -1,0 +1,4 @@
+path,size,sha256,location
+VH_M_Pelvis.glb,1348060,06349b8c70a019b3fd36d4e059e02efed915bf305cf15f8e32547732c6865b09,s3
+crosswalk.csv,1379,05f1523a4c750a2121b37f352bbeeeddbe86ffbd071ec5daedc54fdbcaf0ee2b,git
+metadata.yaml,1532,8d11d4af92036a88278d4b1528127b97baadc23e496c26692ccc6aa1c1530237,git

@@ -1,0 +1,4 @@
+path,size,sha256,location
+3d-vh-m-pelvis.glb,1348340,5bfd2c34b62a7224796d50002bcdf9ded60ea11485a118351dfd1f19c6853e77,s3
+crosswalk.csv,1379,05f1523a4c750a2121b37f352bbeeeddbe86ffbd071ec5daedc54fdbcaf0ee2b,git
+metadata.yaml,2129,234d835194f1951f8f483fc8a5f1cbec4dbc054ff208b8b68d871f95b8c2c3a8,git

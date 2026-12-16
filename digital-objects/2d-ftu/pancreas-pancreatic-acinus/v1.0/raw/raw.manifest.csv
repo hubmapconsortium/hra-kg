@@ -1,0 +1,6 @@
+path,size,sha256,location
+2d-ftu-pancreas-pancreatic-acinus.ai,1373548,072d66157dd60c760a399611dfe33d6838d91d4d9aa6bf0a2f40ecc1afbd0921,s3
+2d-ftu-pancreas-pancreatic-acinus.png,174276,cabdb05b3d294160ead3ab521fd2c59c67ff49db28e56527dc4782e05c5d7aab,git
+2d-ftu-pancreas-pancreatic-acinus.svg,494008,5a6140d24801ec26cfb583359cbfa6a50c5081c4653651fb6841d229f7c9f331,git
+crosswalk.csv,3104,21a4035746bea345ed5718eb00b17d7e988826ca66c0651c09ae9387af769516,git
+metadata.yaml,1497,a7115d42ee7b778c77ed56a1ef7e2de78a45e7af52c0d8caddaaa24f5337eb45,git

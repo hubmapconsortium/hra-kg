@@ -1,0 +1,4 @@
+path,size,sha256,location
+3d-vh-m-pancreas.glb,2110152,6fc5de9825c2ce8449b5bd5c0751d6b754bca4aa1c63ea2353dd09efa5c44a15,s3
+crosswalk.csv,363,02751ff545038977af564a40890b0cdd3fac41d8b9c21a28897dc6ef6602b653,git
+metadata.yaml,1772,58a827c81d7d7170d9c3dfca3afdc005c0c795819e18430e7c9c809dea329a02,git

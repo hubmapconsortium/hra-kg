@@ -1,0 +1,4 @@
+path,size,sha256,location
+VH_M_Liver.glb,1135892,e94f18646d1b8f72cc45b92bdd67bbb4eb71d5bf954888bc8b8f8b52b3940b6a,s3
+crosswalk.csv,1511,fca2a8375741f84bfbfdfba2e1da005bbe4c1fdba5d842738d9417da0d39ce40,git
+metadata.yaml,1718,e53c040a2d04b8b5a35d58e2b2c1859ce0de9b984a46f680f9f79dc0e1e09a39,git

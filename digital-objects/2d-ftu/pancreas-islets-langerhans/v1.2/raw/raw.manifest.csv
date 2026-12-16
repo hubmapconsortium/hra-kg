@@ -1,0 +1,6 @@
+path,size,sha256,location
+2d-ftu-pancreas-islets-langerhans.ai,2750242,8e2bd7d74645a67be067bc2e021cb7595e79f7c4f85172efdcb50e9aeac2251a,s3
+2d-ftu-pancreas-islets-langerhans.png,174633,a10b321fb3f0973f2856635812a7fe35fa118f7a5df5d3a8c8565bac06f504af,git
+2d-ftu-pancreas-islets-langerhans.svg,927250,b4bae91b8eb146a03449110437edcdbc46e029ba165348077d028d4e6f3c37b6,git
+crosswalk.csv,28988,530f9503341a96e275310876d06f9345f28ead007498f5da7ad71ede7ac6549b,git
+metadata.yaml,2045,986e8098e6f559f7c90bf58d61800c7bcd3ebdcff29b3dedf47ae0b5269b7214,git

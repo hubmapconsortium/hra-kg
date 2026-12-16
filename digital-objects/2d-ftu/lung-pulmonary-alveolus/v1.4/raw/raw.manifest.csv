@@ -1,0 +1,6 @@
+path,size,sha256,location
+2d-ftu-lung-pulmonary-alveolus.ai,1875600,274e96ea07c83c39c743efdcd697104ced2e9d71cadf76fe8f1f16afb1cb27b2,s3
+2d-ftu-lung-pulmonary-alveolus.png,167896,aeb828a1883af0af07dfc0f5e4587faa4170a21b95c8e1e4dce61fdba20b5120,git
+2d-ftu-lung-pulmonary-alveolus.svg,467661,d8de022527ffb917a0c04f41a5b256cbfea00859d73759ecbb16439689318c59,git
+crosswalk.csv,9552,1cde5024f69e056f8719b88dedccf972c30fcf7e8ddee971153356cb53e778c0,git
+metadata.yaml,3900,2100b411ebcfc27a202b306c18e53521ebe30b388436ac58eb791102cfe135bb,git

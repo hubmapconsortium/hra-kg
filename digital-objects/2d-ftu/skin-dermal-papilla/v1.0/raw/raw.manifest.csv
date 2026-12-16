@@ -1,0 +1,6 @@
+path,size,sha256,location
+2d-ftu-skin-dermal-papilla.ai,1435712,9d539e04c8a4de9f32c9fad1487b9173dd07cf032b6f8491a37ed13353e06b3d,s3
+2d-ftu-skin-dermal-papilla.png,85800,6699157e3557981b7df6c881feb22b7a2202dd1953542751015e50fccb385824,git
+2d-ftu-skin-dermal-papilla.svg,436813,d676c0b9bed473ff67af7a53d0c11239c50ff0cda4cc4503ec1979edf4ec45b8,git
+crosswalk.csv,4294,a2bb7f43e6aa71ebbfb2071fc36b1278bb37d4b51423649d5fccde647649da25,git
+metadata.yaml,1680,39b3d498877df98dab6da9a322dc66403d67d7be0a9852dc6b2e3f3420de5d0a,git

@@ -1,0 +1,4 @@
+path,size,sha256,location
+VH_M_Kidney_R.glb,1897160,2f189d53d465a9c3b562a1aa98eaf9bc12b49d79f2507250265adbcb5ffd0968,s3
+crosswalk.csv,2273,aa6949013ce8ff1f0b0ae2af5582ed6db2c75e91be07d6c5c570a903d313aec6,git
+metadata.yaml,1544,77f566a3ebb71d731237204dfc476c3295a5b3810a14d16e36d14ea2d4c86bf3,git

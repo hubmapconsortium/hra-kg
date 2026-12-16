@@ -1,0 +1,6 @@
+path,size,sha256,location
+2d-ftu-liver-liver-lobule.ai,4166532,beddabfe6b93c0542090f48939cc36e4d9b05974078cbd33a711e09908c30cb7,s3
+2d-ftu-liver-liver-lobule.png,378518,4dd2bffa8aebeb5d203e860f3a4a6fcf81a11dfbf91cf763912bb9a674e6bafd,git
+2d-ftu-liver-liver-lobule.svg,1344221,a995490cca86be4cb2a1db00d0899f4f9588b4c3dfcf478afe93b2a1e33d0f7a,s3
+crosswalk.csv,18995,2241a9bbc3842e1424ead166639d612587380c22b9873f76ceecacf90b39b376,git
+metadata.yaml,3766,bffa7f9a689f70e7bb5c45569394adecb548d14326877a66898fb5fb2ae17996,git

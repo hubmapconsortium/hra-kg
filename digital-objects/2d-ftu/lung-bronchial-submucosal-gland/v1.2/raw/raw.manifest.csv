@@ -1,0 +1,6 @@
+path,size,sha256,location
+2d-ftu-lung-bronchial-submucosal-gland.ai,2944535,bca0fada2c0619abfd645438bb7af125e044a671a1c0df3da16e08971c9fc500,s3
+2d-ftu-lung-bronchial-submucosal-gland.png,284155,a1389183290107a4d4c6d3a6beb42bdee8fe81c6f344e4684b1913a1c7666fee,git
+2d-ftu-lung-bronchial-submucosal-gland.svg,927610,3b1880430c286d81055df0eaad04d75b9faebe01bd663b7f61cb3090fa029cae,git
+crosswalk.csv,24683,92fd409b5b6360a1cef1261ac610c2904427312541a69d9f66b4681cf5a4bbcd,git
+metadata.yaml,3283,ec0dd4f56cfce1008983660c9b2ccf636e884b96d7cc7ded18f34c26c0d631ea,git

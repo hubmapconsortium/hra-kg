@@ -1,0 +1,4 @@
+path,size,sha256,location
+3d-vh-m-mouth-landmarks.glb,14578836,14c1ff1bcc413c850a234909b7215e9a9b7a5ea7c9fee77558cb15596b60ec71,s3
+crosswalk.csv,2050,777a72bcefcfb049d8374427cf6f317d2927c1634d8df11b68e95758151aad43,git
+metadata.yaml,696,a4357ff02da61ca02b2a6cbb0d200d28c0268b370808e61130111ffc12ad43c4,git

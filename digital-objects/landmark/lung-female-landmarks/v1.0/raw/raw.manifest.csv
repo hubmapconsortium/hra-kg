@@ -1,0 +1,4 @@
+path,size,sha256,location
+3d-vh-f-lung-landmark.glb,4253412,06be12d9315c62073193c753bbb1fab9825e402e3dba6b9121d2461163ac9a86,s3
+crosswalk.csv,664,8fead29e0e34a6a7ab023a85a25534bf0b3d65134b3c7c4683fc088b93c4c039,git
+metadata.yaml,696,3f9f68cdbac3c6ec5498403198cfe6e3dacdd966d9b9411ab6a1bcb830fa445f,git

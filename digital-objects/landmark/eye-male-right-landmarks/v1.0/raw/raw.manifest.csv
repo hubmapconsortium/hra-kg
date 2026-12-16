@@ -1,0 +1,4 @@
+path,size,sha256,location
+3d-vh-m-eye-r-landmark.glb,13402548,d042bfb6199f3cc091accc660a75d3b11968dcdc3925209b0b9d823d16ab8d98,s3
+crosswalk.csv,681,8b79f5a4bf1785b5b0d3889d617491cef200491def49a08cd72349b6bc044970,git
+metadata.yaml,718,4eb038ab60baf4908ad9a564dce9a936ffc6eb35748529d9b130402b745e4fec,git

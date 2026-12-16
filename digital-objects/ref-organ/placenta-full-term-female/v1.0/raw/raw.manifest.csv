@@ -1,0 +1,4 @@
+path,size,sha256,location
+VH_F_Placenta.glb,4917240,6cc1142de48906e4e42bb1cddce901588b256a41b9b3ac300c0a739cb478cbc6,s3
+crosswalk.csv,369,573bfcda8f1a66d205aa86086ca42416e7f1382741b646d9e22c3c50d7265b63,git
+metadata.yaml,2001,8cf784194efc5dc7ae44f867d08b6a5f8bb9daf121f2271b5a3f33ebb723cd51,git

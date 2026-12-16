@@ -1,0 +1,4 @@
+path,size,sha256,location
+NIH_M_Lymph_Node_Right.glb,7412504,c44f6da177f0a6a4842ebe7e3657fc0e6a353df8e738f83fe519c39468dcbc07,s3
+crosswalk.csv,500,bb66103182ea974e70ef91c638707973827e17398f4e5f7e9de2cb57815d0424,git
+metadata.yaml,1961,bcb5870495eb73ab5ad0dc94f0322be1fbe958c09a20c25b2b6f375d33328710,git

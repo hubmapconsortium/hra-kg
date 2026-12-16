@@ -1,0 +1,6 @@
+path,size,sha256,location
+2d-ftu-skin-epidermal-ridge.ai,6240765,fe61f1b34a3ebbfc338105172527ff5e4fff434df649e4dee69a27f1f1c1df8a,s3
+2d-ftu-skin-epidermal-ridge.png,231120,d626bf8eebe72c9cf025d2837ab11630162abf4525adc98f35c711a1c44b86fa,git
+2d-ftu-skin-epidermal-ridge.svg,4779646,50bae5d8012e134dd15650688bb5aefc487525bbe61bbd18cca620fcf74a8fb0,s3
+crosswalk.csv,17316,c19f8fed0f588bddc3b3e8d93aa24128bf6fc9954fc6ff2cbd6816b8d819ece4,git
+metadata.yaml,1667,3e828ddcbe56a94914b422e822aca5bfa6401e0e269985c2163b8e396b88534f,git

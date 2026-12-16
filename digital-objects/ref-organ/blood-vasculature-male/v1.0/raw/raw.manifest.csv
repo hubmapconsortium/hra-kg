@@ -1,0 +1,4 @@
+path,size,sha256,location
+VH_M_Vasculature.glb,4596136,f7ca95bf5d429a3ab93687d5c199174317309d830ed2c670f292f812264b5ab2,s3
+crosswalk.csv,6344,105b9caa00b1bfd4b2d56c9af62ab461c8ad02cfcfc882b26c1e7c9f87b1edc5,git
+metadata.yaml,1334,75077f5e5e84c13666698b23a0805fa186b1ee87da915f79bffcfbcada2147b0,git

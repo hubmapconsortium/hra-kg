@@ -1,0 +1,4 @@
+path,size,sha256,location
+3d-vh-f-ovary-l-landmark.glb,2745764,11c85d604dd01aa371d0c0b6fdfc752e1a97110c8fb3c0c44eb3602d7e27489a,s3
+crosswalk.csv,583,03998ab6dd0e18c51113b0579a78382d11c07b95c8b93351b0f4bf9c8c5fb88e,git
+metadata.yaml,712,78d7169fe33f4a6bdc94f2856d349e9c9e7cdca875ef5f26f3e17c224a217b55,git

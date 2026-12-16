@@ -1,0 +1,4 @@
+path,size,sha256,location
+3d-vh-f-palatine-tonsil-l-landmark.glb,18281428,39bc2d63939d624e1b924d55574a28fd53313414906feabd5caef725e9c09b9d,s3
+crosswalk.csv,701,8d807154c8f810df0c528fd97b74f4ed36470961f97e3db00947c9b88e5d85e0,git
+metadata.yaml,742,9379cd2dfaa9af38dd1d3281d01fd42368ffe94a125f5b265059a1a0e7e95bd3,git

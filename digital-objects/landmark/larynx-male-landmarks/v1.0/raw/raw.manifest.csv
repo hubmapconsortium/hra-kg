@@ -1,0 +1,4 @@
+path,size,sha256,location
+3d-vh-m-larynx-landmark.glb,1863948,3a931d45afc00f71dccbc99024e1a07c16a2ac10e6ae083670ae45bfb598bca4,s3
+crosswalk.csv,1183,5201c0d38ceec5ba14312776d95a0bd4bfaca69bfbd55dee60407f213915c7fc,git
+metadata.yaml,698,672afcb4deb520a314202af667524d1b55d0dd533e1250b267e6d8cd86b6218b,git

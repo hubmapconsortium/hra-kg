@@ -1,0 +1,6 @@
+path,size,sha256,location
+2d-ftu-large-intestine-crypt-lieberkuhn.ai,4189294,6caf41006cfd284be2089be12f03adc9722d06707d7e1a5f9c340a0b1e47ca0a,s3
+2d-ftu-large-intestine-crypt-lieberkuhn.png,729088,1eea68f354b845c899b199485653fd85b4945b3713ce0db7692ac0106058c9a0,git
+2d-ftu-large-intestine-crypt-lieberkuhn.svg,822524,f3a12fbae8c17360f6d0c93dcf74cdf1c004639a3d6e9811f2d240bd6987cc09,git
+crosswalk.csv,34684,088000126fe43aeb532c5e61a283c9502a82aa3b7bae232580ceb425e6f3cd6c,git
+metadata.yaml,3724,d7069eca552301c602ff90a55d8442c350170a93e786fe92ffaf9777bd8f0f15,git

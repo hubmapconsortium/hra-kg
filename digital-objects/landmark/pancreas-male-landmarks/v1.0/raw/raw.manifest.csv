@@ -1,0 +1,4 @@
+path,size,sha256,location
+VH_M_Pancreas_Landmarks.glb,657440,d2ffcfcee94c879425925ccbdccac7b65684c8a90620654a6daeb8a5ec14b3a6,git
+crosswalk.csv,381,1293194033b98627dd519d7092c91798bee633b611167891c38d15eeb1e7bd67,git
+metadata.yaml,702,61b583c78828afe81a308072cbc79dd3e16e698c45096da973fa1aac548116cb,git

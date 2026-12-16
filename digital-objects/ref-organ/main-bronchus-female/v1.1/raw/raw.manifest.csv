@@ -1,0 +1,4 @@
+path,size,sha256,location
+3d-vh-f-main-bronchus.glb,2858852,68cd9d5de66be827ef0a92b424c0a853de5c6f040676308fb969493a2c83addb,s3
+crosswalk.csv,349,5a7b43ef6bfd4a0af4315af90db689b87d4e36dcee99e94dfc6fc8accd9341bc,git
+metadata.yaml,2110,16e244e7854ce1673b1d2cfc90d834b3a138c563f64707b2b5590fc40613123f,git
