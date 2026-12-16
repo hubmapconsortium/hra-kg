@@ -78,4 +78,4 @@ done
 time ./scripts/30-finalize.sh
 time ./scripts/40-create-blazegraph-db.sh
 time ./scripts/80-deploy.sh
-time ./scripts/99x-build-doi-xml-zip.sh
+time ./jobs/build-doi-xml-zip.sh
