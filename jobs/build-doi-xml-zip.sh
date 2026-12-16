@@ -7,15 +7,17 @@ CLEAN="true"
 
 COLL=collection/hra/$VERSION
 PREV_COLL=collection/hra/$PREV
-ZIP=$DEPLOY_HOME/hra-${VERSION}-doi-xmls.zip
+# Kept out of dist/ so it is not deployed to S3 (DataCite admin file only).
+XMLS=scratch/doi-xmls
+ZIP=scratch/hra-${VERSION}-doi-xmls.zip
 
 yq -r '.["digital-objects"][]' digital-objects/$COLL/raw/digital-objects.yaml | sort > 1
 yq -r '.["digital-objects"][]' digital-objects/$PREV_COLL/raw/digital-objects.yaml | sort > 2
 
 export DOs=$(diff 1 2 --suppress-common-lines | grep "<" | perl -pe "s/\<\ //g")
 
-mkdir -p $DEPLOY_HOME/xmls
-rm -rf $DEPLOY_HOME/xmls/* $ZIP
+mkdir -p $XMLS
+rm -rf $XMLS/* $ZIP
 
 for d in $DOs; do
   ID=$(yq -r '.hubmapId' digital-objects/$d/raw/metadata.yaml)
@@ -27,9 +29,9 @@ for d in $DOs; do
       mkdir -p $DEPLOY_HOME/$d
       do-processor deploy-doi-xml $d
     fi
-    cp $DEPLOY_HOME/$d/doi.xml $DEPLOY_HOME/xmls/${ID}.xml
+    cp $DEPLOY_HOME/$d/doi.xml $XMLS/${ID}.xml
   fi
 done
 
-zip -j $ZIP $DEPLOY_HOME/xmls/*.xml
-rm -rf $DEPLOY_HOME/xmls 1 2
+zip -j $ZIP $XMLS/*.xml
+rm -rf $XMLS 1 2

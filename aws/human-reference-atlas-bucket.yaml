@@ -1,0 +1,243 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Description: >-
+  Public S3 bucket for the Human Reference Atlas under the AWS Open Data
+  Sponsorship Program. Based on AWS's official template
+  (https://s3-us-west-2.amazonaws.com/opendata.aws/pds-bucket-cf.yml) plus the
+  handbook's permitted access logging: a public read-only (HTTPS) data bucket
+  with CloudWatch request metrics, Intelligent-Tiering, versioning (old
+  copies expire after 90 days) and CORS; a private
+  access-log bucket with 30-day expiry; and a public SQS/Lambda-subscribable
+  SNS topic announcing new objects.
+
+Parameters:
+  BucketName:
+    Type: String
+    Default: human-reference-atlas
+    Description: Name of the public data bucket.
+  LogRetentionDays:
+    Type: Number
+    Default: 30
+    MinValue: 1
+    MaxValue: 31
+    Description: Days to keep S3 server access logs (program allows at most 1 month).
+  NoncurrentVersionDays:
+    Type: Number
+    Default: 90
+    MinValue: 1
+    Description: >-
+      Days to keep previous versions of overwritten or deleted objects (bucket
+      versioning) before they are permanently removed.
+
+Resources:
+  # ---------------------------------------------------------------------------
+  # Private log bucket: receives S3 server access logs for the data bucket.
+  # ---------------------------------------------------------------------------
+  LogBucket:
+    Type: AWS::S3::Bucket
+    DeletionPolicy: Retain
+    UpdateReplacePolicy: Retain
+    Properties:
+      BucketName: !Sub "${BucketName}-logs"
+      OwnershipControls:
+        Rules:
+          - ObjectOwnership: BucketOwnerEnforced
+      PublicAccessBlockConfiguration:
+        BlockPublicAcls: true
+        IgnorePublicAcls: true
+        BlockPublicPolicy: true
+        RestrictPublicBuckets: true
+      BucketEncryption:
+        ServerSideEncryptionConfiguration:
+          - ServerSideEncryptionByDefault:
+              SSEAlgorithm: AES256
+      LifecycleConfiguration:
+        Rules:
+          - Id: ExpireAccessLogs
+            Status: Enabled
+            ExpirationInDays: !Ref LogRetentionDays
+            AbortIncompleteMultipartUpload:
+              DaysAfterInitiation: 1
+      Tags:
+        - Key: Project
+          Value: Human Reference Atlas
+        - Key: Purpose
+          Value: AWS Open Data access logs
+
+  LogBucketPolicy:
+    Type: AWS::S3::BucketPolicy
+    Properties:
+      Bucket: !Ref LogBucket
+      PolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          # S3 log delivery (works with ACLs disabled).
+          - Sid: AllowS3ServerAccessLogDelivery
+            Effect: Allow
+            Principal:
+              Service: logging.s3.amazonaws.com
+            Action: s3:PutObject
+            Resource: !Sub "arn:${AWS::Partition}:s3:::${BucketName}-logs/*"
+            Condition:
+              ArnLike:
+                aws:SourceArn: !Sub "arn:${AWS::Partition}:s3:::${BucketName}"
+              StringEquals:
+                aws:SourceAccount: !Ref AWS::AccountId
+          - Sid: DenyInsecureTransport
+            Effect: Deny
+            Principal: "*"
+            Action: "s3:*"
+            Resource:
+              - !Sub "arn:${AWS::Partition}:s3:::${BucketName}-logs"
+              - !Sub "arn:${AWS::Partition}:s3:::${BucketName}-logs/*"
+            Condition:
+              Bool:
+                aws:SecureTransport: "false"
+
+  # ---------------------------------------------------------------------------
+  # Public SNS topic: lets anyone subscribe (SQS/Lambda) to new-object events.
+  # ---------------------------------------------------------------------------
+  NewObjectTopic:
+    Type: AWS::SNS::Topic
+    Properties:
+      TopicName: !Sub "${BucketName}-object_created"
+      DisplayName: !Sub "New objects in s3://${BucketName}"
+      Tags:
+        - Key: Project
+          Value: Human Reference Atlas
+
+  NewObjectTopicPolicy:
+    Type: AWS::SNS::TopicPolicy
+    Properties:
+      Topics:
+        - !Ref NewObjectTopic
+      PolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Sid: AllowS3Publish
+            Effect: Allow
+            Principal:
+              Service: s3.amazonaws.com
+            Action: sns:Publish
+            Resource: !Ref NewObjectTopic
+            Condition:
+              ArnLike:
+                aws:SourceArn: !Sub "arn:${AWS::Partition}:s3:::${BucketName}"
+              StringEquals:
+                aws:SourceAccount: !Ref AWS::AccountId
+          - Sid: AllowPublicSubscribe
+            Effect: Allow
+            Principal:
+              AWS: "*"
+            # AWS's template also lists sns:Receive, which is not a real IAM action.
+            Action: sns:Subscribe
+            Resource: !Ref NewObjectTopic
+            Condition:
+              StringEquals:
+                sns:Protocol:
+                  - sqs
+                  - lambda
+
+  # ---------------------------------------------------------------------------
+  # Public data bucket.
+  # ---------------------------------------------------------------------------
+  DataBucket:
+    Type: AWS::S3::Bucket
+    DeletionPolicy: Retain
+    UpdateReplacePolicy: Retain
+    DependsOn:
+      - LogBucketPolicy
+      - NewObjectTopicPolicy
+    Properties:
+      BucketName: !Ref BucketName
+      # CloudWatch request metrics for usage insights (handbook FAQ B.2).
+      MetricsConfigurations:
+        - Id: EntireBucket
+      # ACLs disabled; access is controlled only by the bucket policy.
+      OwnershipControls:
+        Rules:
+          - ObjectOwnership: BucketOwnerEnforced
+      # Allow a public bucket *policy*, but keep public ACLs blocked.
+      PublicAccessBlockConfiguration:
+        BlockPublicAcls: true
+        IgnorePublicAcls: true
+        BlockPublicPolicy: false
+        RestrictPublicBuckets: false
+      # SSE-S3 (not KMS) so anonymous users can read objects.
+      BucketEncryption:
+        ServerSideEncryptionConfiguration:
+          - ServerSideEncryptionByDefault:
+              SSEAlgorithm: AES256
+      # Versioning keeps the previous copy when an object is overwritten or
+      # deleted, so a bad push can be rolled back; old copies expire below.
+      VersioningConfiguration:
+        Status: Enabled
+      LoggingConfiguration:
+        DestinationBucketName: !Ref LogBucket
+        LogFilePrefix: !Sub "${BucketName}/"
+      LifecycleConfiguration:
+        Rules:
+          - Id: IntelligentTiering
+            Status: Enabled
+            Transitions:
+              - StorageClass: INTELLIGENT_TIERING
+                TransitionInDays: 0
+          - Id: AbortIncompleteMultipartUploads
+            Status: Enabled
+            AbortIncompleteMultipartUpload:
+              DaysAfterInitiation: 7
+          - Id: ExpireNoncurrentVersions
+            Status: Enabled
+            NoncurrentVersionExpiration:
+              NoncurrentDays: !Ref NoncurrentVersionDays
+            ExpiredObjectDeleteMarker: true
+      # Browser apps (e.g. HRA web tools) can fetch data directly.
+      CorsConfiguration:
+        CorsRules:
+          - AllowedMethods: [GET, HEAD]
+            AllowedOrigins: ["*"]
+            AllowedHeaders: ["*"]
+            ExposedHeaders: [ETag, Content-Length, Content-Range, Content-Type]
+            MaxAge: 3600
+      NotificationConfiguration:
+        TopicConfigurations:
+          - Event: "s3:ObjectCreated:*"
+            Topic: !Ref NewObjectTopic
+      Tags:
+        - Key: Project
+          Value: Human Reference Atlas
+        - Key: Purpose
+          Value: AWS Open Data Sponsorship Program
+
+  DataBucketPolicy:
+    Type: AWS::S3::BucketPolicy
+    Properties:
+      Bucket: !Ref DataBucket
+      PolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          # Same statement as AWS's official template: public read-only, HTTPS only.
+          - Sid: PublicReadOnlyOverHttps
+            Effect: Allow
+            Principal: "*"
+            Action:
+              - s3:List*
+              - s3:Get*
+            Resource:
+              - !GetAtt DataBucket.Arn
+              - !Sub "${DataBucket.Arn}/*"
+            Condition:
+              Bool:
+                aws:SecureTransport: "true"
+
+Outputs:
+  DataBucketName:
+    Value: !Ref DataBucket
+  DataBucketArn:
+    Value: !GetAtt DataBucket.Arn
+  DataBucketRegionalEndpoint:
+    Value: !GetAtt DataBucket.RegionalDomainName
+  LogBucketName:
+    Value: !Ref LogBucket
+  NewObjectTopicArn:
+    Description: Public SNS topic users can subscribe to (SQS or Lambda) for new-object events.
+    Value: !Ref NewObjectTopic

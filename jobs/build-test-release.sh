@@ -99,15 +99,17 @@ aws s3 sync $DEPLOY_HOME/ $S3_HOME/
 # Computing release XMLs
 export DOs=$(yq -r '.["digital-objects"][]' digital-objects/collection/hra/$VERSION/raw/digital-objects.yaml)
 
-mkdir -p $DEPLOY_HOME/xmls
-rm -rf $DEPLOY_HOME/xmls/*
+# DOI XML zip goes to scratch/, not dist/, so it is not deployed to S3.
+XMLS=scratch/doi-xmls
+mkdir -p $XMLS
+rm -rf $XMLS/*
 
 for d in $DOs; do
   ID=$(yq -r '.hubmapId' digital-objects/$d/raw/metadata.yaml)
-  cp $DEPLOY_HOME/$d/doi.xml $DEPLOY_HOME/xmls/${ID}.xml
+  cp $DEPLOY_HOME/$d/doi.xml $XMLS/${ID}.xml
 done
 
-zip -j $DEPLOY_HOME/hra-${VERSION}-doi-xmls.zip $DEPLOY_HOME/xmls/*.xml
-rm -rf $DEPLOY_HOME/xmls
+zip -j scratch/hra-${VERSION}-doi-xmls.zip $XMLS/*.xml
+rm -rf $XMLS
 
 aws s3 sync $DEPLOY_HOME/ $S3_HOME/
