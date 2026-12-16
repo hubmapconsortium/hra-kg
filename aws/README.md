@@ -22,7 +22,8 @@ files they are built from. The same digital objects can be browsed at <https://l
 
 ## Access
 
-No AWS account is needed.
+No AWS account is needed. Browse the bucket at
+<https://human-reference-atlas.s3.us-east-2.amazonaws.com/index.html>.
 
 ```bash
 # Browse and download with the AWS CLI
@@ -57,6 +58,7 @@ These files set up and fill the bucket:
 | --- | --- |
 | `human-reference-atlas-bucket.yaml` | CloudFormation template: public read over HTTPS, request metrics, Intelligent-Tiering, versioning with 90-day expiry of old copies, CORS, the SNS topic, and a private access-log bucket with 30-day expiry. Based on the AWS Open Data template. |
 | `hra-kg-uploader-policy.json` | IAM policy for the upload user: write to this bucket and read `cdn-humanatlas-io` for server-side copies. It has no `s3:DeleteObjectVersion`, so it can never remove data permanently. |
+| `bucket-index.html` | The bucket's root `index.html`: a browsable listing built on [s3-bucket-listing](https://github.com/rufuspollock/s3-bucket-listing) (MIT), with its script inlined. Upload with `aws --profile hra-opendata s3 cp bucket-index.html s3://human-reference-atlas/index.html --content-type "text/html; charset=utf-8" --cache-control max-age=300`. |
 | `copy-to-open-data.py` | Server-side copy from `cdn-humanatlas-io` (`SRC[=DST]` prefixes, `--exclude REGEX`). Dry run unless `--execute`. Reruns skip objects already copied. |
 | `../src/raw-store.py` | Keeps large raw files (binary > 1 MiB, text > 10 MiB) in `source/` instead of git: `manifest`, `push`, `pull`. |
 
