@@ -3,6 +3,8 @@ digital-objects/*/*/*/enriched
 
 dist/
 scratch/
+# Old local DVC state (large raw files now live in s3://human-reference-atlas/source)
+.dvc/
 staging/
 log*.txt
 jobs*.txt
