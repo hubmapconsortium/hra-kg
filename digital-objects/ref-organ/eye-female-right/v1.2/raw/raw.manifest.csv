@@ -1,0 +1,4 @@
+path,size,sha256,location
+3d-vh-f-eye-r.glb,20697204,5ab1bb0c65167189f88192170d47715744a1d66ef9367feb59ae4dddb02a1005,s3
+crosswalk.csv,1371,9dc71df189506cb47074b2773a93fa06d1198d4aa50509eb0ab801dec0a4e523,git
+metadata.yaml,2172,b0f9e0b6fc4619b86f99e6ede1f9d9aa6f41a8b50a9aaee6f94afce71332d0b5,git

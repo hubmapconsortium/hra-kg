@@ -1,0 +1,4 @@
+path,size,sha256,location
+3d-vh-m-intervertebral-disk.glb,19567220,f63335f49b3d90a97ab97cfb604fed7c524ea035ade350c9b44955d4c1f58de4,s3
+crosswalk.csv,6343,d82764d390e98fdd1e4c9c3984b7b27792692a26a2f2ed3c3690e1deb8abe084,git
+metadata.yaml,1903,e765d432a14c38b219e5410c24735908389e55f3e3d8bab06b32680f5ae56d5c,git

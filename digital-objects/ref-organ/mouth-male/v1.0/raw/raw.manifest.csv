@@ -1,0 +1,4 @@
+path,size,sha256,location
+3d-vh-m-mouth.glb,53487620,aa5bf5f40c45c4679f05d31e7708df3e89b9897c2ff95aa89dbfaf3c501578be,s3
+crosswalk.csv,1823,5df36e7556cf550b880b951093c6adfadcb1b14b95b696c12e2274ff3fe7ae58,git
+metadata.yaml,3029,29f96141337b90d268dff6ffde6870e5b1d10881eadd1cb14ec1fba1ea030abb,git

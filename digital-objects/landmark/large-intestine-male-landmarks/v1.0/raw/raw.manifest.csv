@@ -1,0 +1,4 @@
+path,size,sha256,location
+VH_M_Large_Intestine_Landmarks.glb,1319524,7ba23d1566be8d84a93c93f15715601c5ba9bd812abf834f06a096cd0345ea19,s3
+crosswalk.csv,447,0f4fb86ba03b3931ca02a50c2241bf8890e37d41cd6c12b3c250c96db1745e5b,git
+metadata.yaml,1653,f29011e90f4bab1913ccdd53017550928d51b3d15cc9aff3a4fe6732a4b49061,git

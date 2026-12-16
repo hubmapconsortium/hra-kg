@@ -1,0 +1,6 @@
+path,size,sha256,location
+2d-ftu-kidney-cortical-collecting-duct.ai,647106,24c7b7ec97972bd3d62bae797145256bcdbbf0c9d6f9be01d27871c3e6cf1c82,git
+2d-ftu-kidney-cortical-collecting-duct.png,117828,9cd67c6ddd4581d045affa7316b47f7262bf8b6f10ebbba0972f72558ab165d9,git
+2d-ftu-kidney-cortical-collecting-duct.svg,155144,9ff57550bdf22f0e66994971804625e7a7dd8f08c9c7471929b8481759024af9,git
+crosswalk.csv,3321,09e4a124c0d8e82702c6ac3dc2367f4780ad10cea066b7d89373d402dc107e04,git
+metadata.yaml,2345,e2adb94854aee538652013bac3b7b6821c80963d5b1c3db6c4a99b6bee5d885f,git

@@ -1,0 +1,4 @@
+path,size,sha256,location
+VH_F_Spinal_Cord.glb,7656588,d9bfc840783a415068e34b8a1a9343fff40ad03d0025fafabf74f9d8664887f8,s3
+crosswalk.csv,2701,1c3a82ceea6479ff3a1c823539d7a84ba21d896345c2cb9faab2eb1bbb6c9111,git
+metadata.yaml,1781,3c5376853d09a91db02449c67af3c653a21d03f7081e3c0b365bd745a7bd402e,git

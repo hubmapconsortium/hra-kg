@@ -1,0 +1,4 @@
+path,size,sha256,location
+3d-vh-f-placenta-full-term.glb,4917432,32381ebb2b2369e8e83c2b1e5f94cb1cafccf1e1e23439f80bada482ab9e57ef,s3
+crosswalk.csv,369,573bfcda8f1a66d205aa86086ca42416e7f1382741b646d9e22c3c50d7265b63,git
+metadata.yaml,2595,f7bd64017a7700d3146d179ed39270bad8a334d367b9ff2ddce20346e3990b23,git

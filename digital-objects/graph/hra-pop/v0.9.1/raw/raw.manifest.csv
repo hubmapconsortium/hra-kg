@@ -1,0 +1,4 @@
+path,size,sha256,location
+atlas-as-cell-summaries.jsonld,1508117,364f6b309e19861acfcb6eb3b388757007ce548366dec1571857112cc394e854,git
+atlas-enriched-dataset-graph.jsonld,39093789,d13355ceb475d03fbf68cb299026eaffc5e5a9b4030f52f7c97a2e054d3d9513,s3
+metadata.yaml,2416,f168a9ee83289a1e443e55f3638722bf7ccb8ce8fa314e76db022866bdf7a27b,git

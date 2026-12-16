@@ -1,0 +1,4 @@
+path,size,sha256,location
+3d-vh-m-united.glb,217772144,d5370d7b38049dba178ebcdce864f8d971e0b2a29a88b58df0207b4f354a8f19,s3
+crosswalk.csv,48534,e20a005b73a65b498cbb0d21d3cf8897d5b90bd94012dc8dcada4dbf5cf7cb04,git
+metadata.yaml,2232,fef6efed1b14a77aa90c85893d487d6fcd7854eba3c1d581e556681b524966cb,git

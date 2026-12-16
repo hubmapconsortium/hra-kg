@@ -1,0 +1,6 @@
+path,size,sha256,location
+2d-ftu-placenta-chorionic-terminal-villus.ai,1555342,ca683db3d6e0cbfe7fb8909adbd551e79dd915ab2a30a83bca8902faf29521b3,s3
+2d-ftu-placenta-chorionic-terminal-villus.png,1212548,c6d56660a8f14eadb181835836e9f755508c315e9dcede15ccb36276798177a4,s3
+2d-ftu-placenta-chorionic-terminal-villus.svg,335623,651abfede7d2709716eb98b75d55c3239bafcc1fd06c55c4aa248a32a02c13f2,git
+crosswalk.csv,11512,51a704a3028a914ad4d8dab5c08ba6fa6575c536619f773ebb4dd43377ffe067,git
+metadata.yaml,3932,bd98d3fd867d91fce5db9d3ca687978821478b600183be5b97044613b8827910,git

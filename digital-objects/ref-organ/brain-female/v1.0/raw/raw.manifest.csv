@@ -1,0 +1,4 @@
+path,size,sha256,location
+Allen_F_Brain.glb,11850160,a96d4343dfce3b22aef6cad1a7a6ac289d7d074e562fc4c73c72ebbb2d711f41,s3
+crosswalk.csv,10404,5ac070acdec7aae6606be52a7dc2ded06d00f9589312118f39ce5fcfd0ce5742,git
+metadata.yaml,1555,118f709bd6770d1a073868a81813db58d4f24a3b136cb158cfdb5043cfae16bd,git

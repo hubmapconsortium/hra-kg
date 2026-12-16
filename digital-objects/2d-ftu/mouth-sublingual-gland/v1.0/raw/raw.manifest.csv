@@ -1,0 +1,6 @@
+path,size,sha256,location
+2d-ftu-mouth-sublingual-gland.ai,4944898,d93662a7e4caefc700fa14fa3d165b13393605777d5e2fe661abe9840e234cb1,s3
+2d-ftu-mouth-sublingual-gland.png,1877248,fd7ca804c173c90747e76274f1cf173787a430bfc6c28bb155446c245968f3ef,s3
+2d-ftu-mouth-sublingual-gland.svg,1225079,e803f374cdfda761d7f8099293a5127966f9010b288e242cfd58a79e1227a702,s3
+crosswalk.csv,36445,13952c66957de8dec054adadcd8789e805648351ed2c702ff4b8d663974f733e,git
+metadata.yaml,3095,bdaa2f99dadc15475df3c7d31a58abe41e7c8c297f19f6672d842bf40e9daecc,git

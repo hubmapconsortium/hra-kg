@@ -1,0 +1,4 @@
+path,size,sha256,location
+VH_M_Spinal_Cord_Landmarks.glb,13687004,fdc72dd5d52e018862e86f5ff3c1d9b47f7a1f284e6bbc7871a671feda453f42,s3
+crosswalk.csv,672,7d33d6c9fa54a9013707d1315506e7c51578825b6235287cdc94b8600f16e5db,git
+metadata.yaml,711,6b2d0ad1e0eae5ced408601d9d1ef5e95d8ae2ef0271862a678f1f7d042523e5,git

@@ -1,0 +1,6 @@
+path,size,sha256,location
+2d-ftu-thymus-thymus-lobule.ai,7957175,9219b5148e34e6162d20620676ea28999ea9adde9e9033b9fe30e4faf06111fa,s3
+2d-ftu-thymus-thymus-lobule.png,591617,4ff242eab6371fa01110286fb3e53760b9abf0f178fb3613d43b30a44f3adfde,git
+2d-ftu-thymus-thymus-lobule.svg,2241068,d198eee7527e090386c4d28876dad662c42739a26d6d3b4eb633e034332830eb,s3
+crosswalk.csv,66561,5c2fbaaf6f1c592aa4f34cd52e600ecbccfa9cc7976e3bfbf4b0c0b26215af5c,git
+metadata.yaml,2754,4c4d847fdc44711945b5fa52e6f044590df013b7bbc8bae69b53feb944f86a51,git

@@ -1,0 +1,4 @@
+path,size,sha256,location
+VH_M_Heart_Landmarks.glb,3320532,c63e314bf8c560a088dc4de0a72802d511d5e7b2c1514a805ff32b9411c1dfa8,s3
+crosswalk.csv,355,de9e7a7903a567cf5d8f43aec15bc99dab54fb34acfe76545811d399d1f83bcf,git
+metadata.yaml,693,eaf1be63953564fc73bbbb53b7faf24f7305a44a9a38f3776b821e2f6a093c59,git

@@ -1,0 +1,4 @@
+path,size,sha256,location
+3d-vh-f-spinal-cord-landmark.glb,7048804,b6cb51483447bcb2f89f00681688a871ab6489b1462f4dd74665bcf75abce438,s3
+crosswalk.csv,686,43b1af74e36ceba54c6fabe6fb0bd0bdc87a7f787ccd4c7c8c8a47a604abd113,git
+metadata.yaml,717,d0beb9995804db1b5dcb1a52d051a338c153a4c512e28d23e670e2c871d399cc,git

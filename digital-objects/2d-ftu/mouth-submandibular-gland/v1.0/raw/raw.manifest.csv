@@ -1,0 +1,6 @@
+path,size,sha256,location
+2d-ftu-mouth-submandibular-gland.ai,4719198,0ac44ac62581b7e67436aa6e134cae06b45961d6c58f1bdf0c68c1df7ec7a322,s3
+2d-ftu-mouth-submandibular-gland.png,2059662,8a005b09638795e3fbeade6d97fe5015329c6563a3e93d01a1d54945de014197,s3
+2d-ftu-mouth-submandibular-gland.svg,1497956,dd79a555407d475064c1a65503547ce6a3e96b9a86d94de114d2be2b1b3605b2,s3
+crosswalk.csv,35839,e441e0cbcc1ffbb1f065bc83b9f4b1d72032a7713bf2b5537a6c969837cef18b,git
+metadata.yaml,3136,a53694f9f0e996653db3a330c36c921534fe5b9100e34948770931ec90eaf5aa,git

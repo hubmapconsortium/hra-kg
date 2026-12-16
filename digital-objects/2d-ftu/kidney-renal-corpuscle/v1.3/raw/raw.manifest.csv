@@ -1,0 +1,6 @@
+path,size,sha256,location
+2d-ftu-kidney-renal-corpuscle.ai,5134681,9dd95fc957a8d93950c054524e5d6d9dc23e72097cf093b492c16e793feec879,s3
+2d-ftu-kidney-renal-corpuscle.png,303702,a43cec01eed49d4e03beeccc89107516f2a42b6aa9fab198a2f93b0a28c2b950,git
+2d-ftu-kidney-renal-corpuscle.svg,1280038,4f80bdd96d38e6e035b3ee20129880cfa07cceb3896d87609e57113b8cf460a0,s3
+crosswalk.csv,21350,be258aad09c8c97a039b33207386fa09f0f736243276b7c5eea12952d87b7905,git
+metadata.yaml,3709,39145457041406a67159ff49ed28fcfc695e7284db0f07113da73cc39a76f0f0,git

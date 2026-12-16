@@ -1,0 +1,6 @@
+path,size,sha256,location
+2d-ftu-spleen-red-pulp.ai,51473493,7c32513f13139e2edbe6a7f194fd6f307d4f63c8848412a73fa5d1191686a2f6,s3
+2d-ftu-spleen-red-pulp.png,684495,dfc8fb6b42955c73b435f5e454bcedeade22072ba6097c1af8938bce01ef2270,git
+2d-ftu-spleen-red-pulp.svg,8095102,f9bec7485145dcabb41a9a16acf46b72a381aa2383d9dd43c53cda314b76cb22,s3
+crosswalk.csv,13219,d75989bd77b71f40f2bfa7ef08c6d16e010eb0de735979648e0d08202ea28cbd,git
+metadata.yaml,3336,8e0e521e6ff4474158b27d8b8f4c71eee411e3748b314de727a33269aa67011a,git

@@ -1,0 +1,6 @@
+path,size,sha256,location
+2d-ftu-mouth-parotid-gland.ai,4284672,1849fa9080e7c25af32a2f79290d50c8224f220143a7cb85f7abe5989d0dff52,s3
+2d-ftu-mouth-parotid-gland.png,405560,e3dc6e48bafca2a0acf0bac90d0b7f7eef5739cb797c2318cb6eecadb1edecb7,git
+2d-ftu-mouth-parotid-gland.svg,1125818,12cf2f5de97cddb43aaf4c602bff663288d29ba4fce5ead17bc1f1fa7521ab15,s3
+crosswalk.csv,36249,a9bcf8ee889d4f07ffb15c35def15f56db2334eb5e24faaea69bd033ee65e372,git
+metadata.yaml,3127,6e745b68cfbdcbd7ae8cfd45c973cbc8f708fe0fb277d9922e5d67e001ab0436,git

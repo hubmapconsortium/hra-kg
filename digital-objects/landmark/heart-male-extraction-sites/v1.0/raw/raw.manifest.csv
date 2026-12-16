@@ -1,0 +1,4 @@
+path,size,sha256,location
+VH_M_Heart_Extraction_Sites.glb,1911304,d88eb7c1e5ee5f485fb0871dc69bc6dca2eb61c3bd342861e9007c6b530096d0,s3
+crosswalk.csv,6600,9e6cb525a745b6a38ebddd781c7846fdbad7832eeefe634c613fdc672a84ddf6,git
+metadata.yaml,1540,ae36d6320d0ecf3678ed286ea0c62895323fa717dec89a05640b2eff9d3ef83d,git

@@ -1,0 +1,4 @@
+path,size,sha256,location
+3d-vh-f-spinal-cord.glb,7657228,ececed633894787f9b0d22f2c68b65831202bc7b5f8b46f7517877a38fbcdb80,s3
+crosswalk.csv,2701,1c3a82ceea6479ff3a1c823539d7a84ba21d896345c2cb9faab2eb1bbb6c9111,git
+metadata.yaml,2170,d395b9e57d8c4f3e0da377ee8d0ebf96ce090fbc7bb1e15de679a9e4143f5bba,git

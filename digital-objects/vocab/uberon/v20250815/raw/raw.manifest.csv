@@ -1,0 +1,3 @@
+path,size,sha256,location
+metadata.yaml,1024,84618208abd333696a2eb165a0795ffe6586f0ef939fdf1a7e0347fc147f34dc,git
+uberon.owl,97224372,f9f8e860860049db0e146fef2bcab36269767ed55fb1e50d8dc73dc87c201bfc,s3

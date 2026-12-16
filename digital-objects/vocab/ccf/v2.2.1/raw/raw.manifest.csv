@@ -1,0 +1,5 @@
+path,size,sha256,location
+ccf-bso-base.ttl,8406,082cd9845a51de25dd8af84bc42844240af958b2b4449c7c6753dd633f614f1c,git
+ccf-sco-base.ttl,17597,7e3db6e25b8e565c62ff03436f8c01bd60c6341dec6716ae82c181ba1b703adb,git
+ccf-spo-base.ttl,11903,6fa23c5fb0f4c42cf7c19275b59d7edfe6426fa2693c42dac1c0143a0675c49f,git
+metadata.yaml,1123,763966d2eeb4cc112634df8fb82d7b7198844b0aa206e449a961625cf0cfa9db,git

@@ -1,0 +1,4 @@
+path,size,sha256,location
+VH_F_Lung.glb,11240608,a6a81718f4d0974bcbab47c6dc38efc941ad5c7f5f256bf7ff112c710a7fd932,s3
+crosswalk.csv,5959,c66e58548ff74b238ef7b056f1de6df64e8b3a400676208bd2a91622e50dd4ae,git
+metadata.yaml,1527,6bcda9aa8a3070510a3cf846f0dd956da2b462966af5b86188fc95275e88ddde,git

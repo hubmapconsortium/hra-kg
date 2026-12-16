@@ -1,0 +1,6 @@
+path,size,sha256,location
+2d-ftu-pancreas-endocrine-pancreas.ai,2808269,67f40677bca80fcdbf9f2486c22759060899e9d3ac85e60d81ad161a864b384a,s3
+2d-ftu-pancreas-endocrine-pancreas.png,172543,60cb52561ce89d34fe9d8892c6cc229dd6a4be220ecebe6496323895bddd9d25,git
+2d-ftu-pancreas-endocrine-pancreas.svg,2127435,6cc3238cc00c5f773dee981eeee14d238856a24725ecd7c784cab00e06600692,s3
+crosswalk.csv,28988,530f9503341a96e275310876d06f9345f28ead007498f5da7ad71ede7ac6549b,git
+metadata.yaml,2077,707af4302bd9716c358d569a75a5f9ec2ce1365dffca91c61ca5abd18fbe6c54,git

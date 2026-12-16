@@ -1,0 +1,6 @@
+path,size,sha256,location
+2d-ftu-prostate-prostate-glandular-acinus.ai,5705070,350ffa8266472afacd79fc212325d90303a230c3c10167376925942f3d8a022d,s3
+2d-ftu-prostate-prostate-glandular-acinus.png,285289,9bf4b8a6a5f2be0d1fbf98a4fd247b85feda92b877fea6b059293f8e99a4b624,git
+2d-ftu-prostate-prostate-glandular-acinus.svg,1692181,a5e086701e9d845e62726167dc45b9196b6084c3239fa37ad0867ebea3bb9c69,s3
+crosswalk.csv,82277,e1ed1458e50eba06eecbe6c4e264ab0e7b76d38ac846856f0a4f4bd0935c9f06,git
+metadata.yaml,1917,6994d0fe52459c470f8bbf805fc7bfb3f8dc733fa58a7f62ff76d23342aac144,git

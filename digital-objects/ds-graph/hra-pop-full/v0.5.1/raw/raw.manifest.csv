@@ -1,0 +1,3 @@
+path,size,sha256,location
+full-dataset-graph.jsonld,13058099,351f9c99bc392af051b7e17ac66d0f5c948c7dd614ff63ee424acd777b0883af,s3
+metadata.yaml,2466,dc6dd3f14f1c2fcb2f2472475b7fdcfef5ec01e37d0eb1c88180233f136442de,git

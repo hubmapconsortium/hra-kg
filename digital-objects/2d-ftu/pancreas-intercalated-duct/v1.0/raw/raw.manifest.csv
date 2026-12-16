@@ -1,0 +1,6 @@
+path,size,sha256,location
+2d-ftu-pancreas-intercalated-duct.ai,1066127,3416c9ae966d3cd209ba0fd10ee6ae88b27fb54c582c697383bc420dc787d021,s3
+2d-ftu-pancreas-intercalated-duct.png,148112,ceee288aed42fd804d2bf5f93e3c3e52957a45dc09332f9928e1ac7f4b2792fe,git
+2d-ftu-pancreas-intercalated-duct.svg,286289,56c523ebeaf7dd41174f29f489f67a689c6a9377c04ff54391830a16281f5078,git
+crosswalk.csv,4203,18829f5a278cc43248ad371b69b64a11139cdaf4949d6f7153dfd0fc3042638e,git
+metadata.yaml,1530,f51728022dee3eee569d4d13354d0d7d56c33af589fc7aa0765e6b53644c43be,git

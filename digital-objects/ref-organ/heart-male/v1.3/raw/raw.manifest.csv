@@ -1,0 +1,4 @@
+path,size,sha256,location
+3d-vh-m-heart.glb,4071772,689df039c8bc264ea06a44cd926762976f0666c0ff2dc532d046409b185e6b0c,s3
+crosswalk.csv,1216,9c8ce8f37228aaeab359ffb7c40b83904062b773bf464a7ca5d5f7f7636f9313,git
+metadata.yaml,1998,1a12280db35c2eb5d615b1d707ecfa9e2aed72e658cd3aaa31ddf54460bcfcba,git

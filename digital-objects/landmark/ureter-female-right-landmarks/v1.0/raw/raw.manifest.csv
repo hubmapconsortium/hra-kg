@@ -1,0 +1,4 @@
+path,size,sha256,location
+3d-vh-f-ureter-r-landmark.glb,1126736,3c05ff9aef80070895bd48b36606ca52d29b2982d48cec49ab709990857d0cc7,s3
+crosswalk.csv,546,0bcc3112ce407e3dddb2a1ae537848925d0d0b322aeb7b467eb694c300e30809,git
+metadata.yaml,717,3a1a0302a5c67c0a14c8a64b0467b67fc2cdac94d7a764f9ee0416041b6f7216,git

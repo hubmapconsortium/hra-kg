@@ -1,0 +1,6 @@
+path,size,sha256,location
+2d-ftu-spleen-white-pulp.ai,54166775,ee405f1e0807c3ba8badd42fd92b9f8bca9fadceb798d0660e2039b747fdf827,s3
+2d-ftu-spleen-white-pulp.png,717823,edda3ff6d62e941ea0fdc897e52c81a33e0121dcb5d63ec77096310252613759,git
+2d-ftu-spleen-white-pulp.svg,9784902,5d762f3b4c7dc1fecca89bf4aa2e0324b60749fdd1a3a53424678efeef160b91,s3
+crosswalk.csv,9617,e9905db7a9c6a02f96a1505d78b783ea647d8d35db8fe137552b5406b1d7e193,git
+metadata.yaml,1464,df57cbf60b4b6aabe28ad47f79ab96fbb79a533e3e8b40286add1b2e5a129b78,git

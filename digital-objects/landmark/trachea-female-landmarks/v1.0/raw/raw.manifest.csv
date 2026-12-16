@@ -1,0 +1,4 @@
+path,size,sha256,location
+3d-vh-f-trachea-landmark.glb,3524560,414a4dccafeba8d937c8bc949895715047bde3e901f78efdfba999f6d24760a8,s3
+crosswalk.csv,417,1c33507d2c8c50a15be2b84470612ca43ee8de71e94eb43f3acbaaea1ce4fa67,git
+metadata.yaml,705,4d4e189f1030c5c3fbd26c058c36c50a3efc00d4f1c578b8f495b1f656bdc29c,git

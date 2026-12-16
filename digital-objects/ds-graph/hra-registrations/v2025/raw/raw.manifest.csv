@@ -1,0 +1,4 @@
+path,size,sha256,location
+dataset-graph.jsonld,3002461,9622e2e90b89ab71bba7b5dc9bfa5c1a4858b6a7fcf20e6726f6c38f503e2da4,git
+metadata.yaml,2183,74f8e0d239d0f41afb7470153c087f7b39ec2ff42f40bb8c2eb25957e9bf23f1,git
+url.txt,84,66c4164dfc2737ae5ec98885e2dea3f53e380db9dd4db30b1e9f9da1eb4ee1ce,git

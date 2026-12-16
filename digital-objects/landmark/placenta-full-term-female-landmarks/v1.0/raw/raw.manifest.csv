@@ -1,0 +1,4 @@
+path,size,sha256,location
+3d-vh-f-placenta-landmark.glb,2421880,41c49d4028ba231371d1462021b3f4a9582384fe0ce1eaa969e23c3ca6f3d86e,s3
+crosswalk.csv,410,043d6c7f5b006e7d0cf2df546cd68d49493649cb12401dce442bd679e6c057d5,git
+metadata.yaml,729,abce43e6c692c032c9a5d8a095fc2fa80ca28b5d740428c707c102bbfbbdcab0,git
